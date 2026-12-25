@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="style.css">
+		<title>Pathfinder 2e</title>
+		<meta name="author" content="SATO" >
+		<meta name="copyright" content="">
+		<meta name="keywords" content="">
+		<meta name="description" content="Pathfinder 2e Homebrew Rules">
+		<meta name="ROBOTS" content="NOINDEX, NOFOLLOW">
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
+		<meta http-equiv="content-style-type" content="text/css">
+		<meta http-equiv="expires" content="0">
+		<script type="text/javascript" src="myscripts.js"></script>
+	</head>
+	<style>
+		body {
+		  /*background: linear-gradient(to right, #6814cd 0%, #3163f3 100%);*/
+		  background-image: url(Pathfinderbackground.jpg);
+		  background-repeat: no-repeat;
+		  background-attachment: fixed;
+		  background-size: 100% 100%;
+		  font: normal 18px/1.5 Helvetica, sans-serif;
+		}
+	</style>
+
+		<body>
+
+			<button onclick="Hide()">Hide pages</button>
+
+			<p id="principal_header">Pathfinder Second Edition</p>
+
+				<div class="tab">
+				  <button class="tablinks" onclick="tab(event, 'Part1')">Level DC</button>
+				  <button class="tablinks" onclick="tab(event, 'Part2')">Earn Income</button>
+				  <button class="tablinks" onclick="tab(event, 'Part3')">Material Statistics</button>
+					<button class="tablinks" onclick="tab(event, 'Part4')">Action</button>
+					<button class="tablinks" onclick="tab(event, 'Part5')">Activities</button>
+					<button class="tablinks" onclick="tab(event, 'Part6')">Encounter Managment</button>
+					<button class="tablinks" onclick="tab(event, 'reset')" style="position: absolute;left: 1512px;border-radius: 0px 20px 0px 0px;"> &nbsp </button>
+				</div>
+
+<!-- Level DC -->
+
+				<div id="Part1" class="tabcontent">
+					<div style="float: left; margin-left:200px;margin-top:50px;">
+						<table class="tablacentral">
+							<tr><th class="td1">Level</th><th class="td1">DC</th></tr>
+							<tr><td class="td2">0</td><td class="td1">14</td></tr>
+							<tr><td class="td2">1</td><td class="td1">15</td></tr>
+							<tr><td class="td2">2</td><td class="td1">16</td></tr>
+							<tr><td class="td2">3</td><td class="td1">18</td></tr>
+							<tr><td class="td2">4</td><td class="td1">19</td></tr>
+							<tr><td class="td2">5</td><td class="td1">20</td></tr>
+							<tr><td class="td2">6</td><td class="td1">22</td></tr>
+						</table>
+					</div>
+					<div style="float: left;margin-top:50px;">
+						<table class="tablacentral">
+							<tr><th class="td1">Level</th><th class="td1">DC</th></tr>
+							<tr><td class="td2">7</td><td class="td1">23</td></tr>
+							<tr><td class="td2">8</td><td class="td1">24</td></tr>
+							<tr><td class="td2">9</td><td class="td1">26</td></tr>
+							<tr><td class="td2">10</td><td class="td1">27</td></tr>
+							<tr><td class="td2">11</td><td class="td1">28</td></tr>
+							<tr><td class="td2">12</td><td class="td1">30</td></tr>
+							<tr><td class="td2">13</td><td class="td1">31</td></tr>
+						</table>
+					</div>
+					<div style="float: left;margin-top:50px;">
+						<table class="tablacentral">
+							<tr><th class="td1">Level</th><th class="td1">DC</th></tr>
+							<tr><td class="td2">14</td><td class="td1">32</td></tr>
+							<tr><td class="td2">15</td><td class="td1">34</td></tr>
+							<tr><td class="td2">16</td><td class="td1">35</td></tr>
+							<tr><td class="td2">17</td><td class="td1">36</td></tr>
+							<tr><td class="td2">18</td><td class="td1">38</td></tr>
+							<tr><td class="td2">19</td><td class="td1">39</td></tr>
+							<tr><td class="td2">20</td><td class="td1">40</td></tr>
+						</table>
+					</div>
+					<div>
+						<table class="tablacentral">
+							<tr><th class="td1">Spell Level</th><th class="td1">DC</th></tr>
+							<tr><td class="td2">1st</td><td class="td1">15</td></tr>
+							<tr><td class="td2">2nd</td><td class="td1">18</td></tr>
+							<tr><td class="td2">3rd</td><td class="td1">20</td></tr>
+							<tr><td class="td2">4th</td><td class="td1">23</td></tr>
+							<tr><td class="td2">5th</td><td class="td1">26</td></tr>
+							<tr><td class="td2">6th</td><td class="td1">28</td></tr>
+							<tr><td class="td2">7th</td><td class="td1">31</td></tr>
+							<tr><td class="td2">8th</td><td class="td1">34</td></tr>
+							<tr><td class="td2">9th</td><td class="td1">36</td></tr>
+							<tr><td class="td2">10th</td><td class="td1">39</td></tr>
+						</table>
+						<table style="float: right;margin-top:15px;">
+							<td class="td3">*If the spell is uncommon or rare, its difficulty should be adjusted accordingly</td></tr>
+						</table>
+						<br>
+						<br>
+						<br>
+					</div>
+				</div>
+
+<!-- Earn Income -->
+
+				<div id="Part2" class="tabcontent">
+				  <div>
+						<table class="tablacentral">
+							<tr><th class="td3">Task Level</th><th class="td3">DC</th><th class="td3">Failed</th><th class="td3">Trained</th><th class="td3">Expert</th><th class="td3">Master</th><th class="td3">Legendary</th></tr>
+							<tr><td class="td1">0</td><td class="td1">14</td><td class="td1">1 cp</td><td class="td1">5 cp</td><td class="td1">5 cp</td><td class="td1">5 cp</td><td class="td1">5 cp</td></tr>
+							<tr><td class="td2">1</td><td class="td2">15</td><td class="td2">2 cp</td><td class="td2">2 sp</td><td class="td2">2 sp</td><td class="td2">2 sp</td><td class="td2">2 sp</td></tr>
+							<tr><td class="td1">2</td><td class="td1">16</td><td class="td1">4 cp</td><td class="td1">3 sp</td><td class="td1">3 sp</td><td class="td1">3 sp</td><td class="td1">3 sp</td></tr>
+							<tr><td class="td2">3</td><td class="td2">18</td><td class="td2">8 cp</td><td class="td2">5 sp</td><td class="td2">5 sp</td><td class="td2">5 sp</td><td class="td2">5 sp</td></tr>
+							<tr><td class="td1">4</td><td class="td1">19</td><td class="td1">1 sp</td><td class="td1">7 sp</td><td class="td1">8 sp</td><td class="td1">8 sp</td><td class="td1">8 sp</td></tr>
+							<tr><td class="td2">5</td><td class="td2">20</td><td class="td2">2 sp</td><td class="td2">9 sp</td><td class="td2">1 gp</td><td class="td2">1 gp</td><td class="td2">1 gp</td></tr>
+							<tr><td class="td1">6</td><td class="td1">22</td><td class="td1">3 sp</td><td class="td1">1gp, 5 sp</td><td class="td1">2 gp</td><td class="td1">2 gp</td><td class="td1">2 gp</td></tr>
+							<tr><td class="td2">7</td><td class="td2">23</td><td class="td2">4 sp</td><td class="td2">2 gp</td><td class="td2">2 gp, 5 sp</td><td class="td2">2 gp, 5 sp</td><td class="td2">2 gp, 5 sp</td></tr>
+							<tr><td class="td1">8</td><td class="td1">24</td><td class="td1">5 sp</td><td class="td1">2 gp, 5sp</td><td class="td1">3 gp</td><td class="td1">3 gp</td><td class="td1">3 gp</td></tr>
+							<tr><td class="td2">9</td><td class="td2">26</td><td class="td2">6 sp</td><td class="td2">3 gp</td><td class="td2">4 gp</td><td class="td2">4 gp</td><td class="td2">4 gp</td></tr>
+							<tr><td class="td1">10</td><td class="td1">27</td><td class="td1">7 sp</td><td class="td1">4 gp</td><td class="td1">5 gp</td><td class="td1">6 gp</td><td class="td1">6 gp</td></tr>
+							<tr><td class="td2">11</td><td class="td2">28</td><td class="td2">8 sp</td><td class="td2">5 gp</td><td class="td2">6 gp</td><td class="td2">8 gp</td><td class="td2">8 gp</td></tr>
+							<tr><td class="td1">12</td><td class="td1">30</td><td class="td1">9 sp</td><td class="td1">6 gp</td><td class="td1">8 gp</td><td class="td1">10 gp</td><td class="td1">10 gp</td></tr>
+							<tr><td class="td2">13</td><td class="td2">31</td><td class="td2">1 gp</td><td class="td2">7 gp</td><td class="td2">10 gp</td><td class="td2">15 gp</td><td class="td2">15 gp</td></tr>
+							<tr><td class="td1">14</td><td class="td1">32</td><td class="td1">1gp, 5 sp</td><td class="td1">8 gp</td><td class="td1">15 gp</td><td class="td1">20 gp</td><td class="td1">20 gp</td></tr>
+							<tr><td class="td2">15</td><td class="td2">34</td><td class="td2">2 gp</td><td class="td2">10 gp</td><td class="td2">20 gp</td><td class="td2">28 gp</td><td class="td2">28 gp</td></tr>
+							<tr><td class="td1">16</td><td class="td1">35</td><td class="td1">2gp, 5 sp</td><td class="td1">13 gp</td><td class="td1">25 gp</td><td class="td1">36 gp</td><td class="td1">40 gp</td></tr>
+							<tr><td class="td2">17</td><td class="td2">36</td><td class="td2">3 gp</td><td class="td2">15 gp</td><td class="td2">30 gp</td><td class="td2">45 gp</td><td class="td2">55 gp</td></tr>
+							<tr><td class="td1">18</td><td class="td1">38</td><td class="td1">4 gp</td><td class="td1">20 gp</td><td class="td1">45 gp</td><td class="td1">70 gp</td><td class="td1">90 gp</td></tr>
+							<tr><td class="td2">19</td><td class="td2">39</td><td class="td2">6 gp</td><td class="td2">30 gp</td><td class="td2">60 gp</td><td class="td2">100 gp</td><td class="td2">130 gp</td></tr>
+							<tr><td class="td1">20</td><td class="td1">40</td><td class="td1">8 gp</td><td class="td1">40 gp</td><td class="td1">75 gp</td><td class="td1">150 gp</td><td class="td1">200 gp</td></tr>
+							<tr><td class="td2">20 (critical success)</td><td class="td2">--</td><td class="td2">--</td><td class="td2">50 gp</td><td class="td2">90 gp</td><td class="td2">175 gp</td><td class="td2">300 gp</td></tr>
+						</table>
+					</div>
+				</div>
+
+<!-- Material Statistics -->
+
+				<div id="Part3" class="tabcontent">
+					<div>
+						<table class="tablacentral">
+							<tr><th class="td3">Material</th><th class="td3">Hardness</th><th class="td3">HP</th><th class="td3">BT</th><th class="td3">Example Items</th></tr>
+							<tr><td class="td1">Paper</td><td class="td1">0</td><td class="td1">1</td><td class="td1">--</td><td class="td1">Book pages, paper fan, scroll</td></tr>
+							<tr><td class="td2">Thin cloth</td><td class="td2">0</td><td class="td2">1</td><td class="td2">--</td><td class="td2">Kite, silk dress, undershirt</td></tr>
+							<tr><td class="td1">Thin glass</td><td class="td1">0</td><td class="td1">1</td><td class="td1">--</td><td class="td1">Bottle, spectacles, window pane</td></tr>
+							<tr><td class="td2">Cloth</td><td class="td2">1</td><td class="td2">4</td><td class="td2">2</td><td class="td2">Cloth armor, heavy jacket, sack, tent</td></tr>
+							<tr><td class="td1">Glass</td><td class="td1">1</td><td class="td1">4</td><td class="td1">2</td><td class="td1">Glass block, glass table, heavy vase</td></tr>
+							<tr><td class="td2">Glass Structure</td><td class="td2">2</td><td class="td2">8</td><td class="td2">4</td><td class="td2">Glass block wall</td></tr>
+							<tr><td class="td1">Thin leather</td><td class="td1">2</td><td class="td1">8</td><td class="td1">4</td><td class="td1">Backpack, jacket, pouch, strap, whip</td></tr>
+							<tr><td class="td2">Thin rope</td><td class="td2">2</td><td class="td2">8</td><td class="td2">4</td><td class="td2">Standard adventuring rope</td></tr>
+							<tr><td class="td1">Thin wood</td><td class="td1">3</td><td class="td1">12</td><td class="td1">6</td><td class="td1">Chair, club, sapling, wooden shield</td></tr>
+							<tr><td class="td2">Leather</td><td class="td2">4</td><td class="td2">16</td><td class="td2">8</td><td class="td2">Leather armor, saddle</td></tr>
+							<tr><td class="td1">Rope</td><td class="td1">4</td><td class="td1">16</td><td class="td1">8</td><td class="td1">Industrial rope, ship rigging</td></tr>
+							<tr><td class="td2">Thin Stone</td><td class="td2">5</td><td class="td2">16</td><td class="td2">8</td><td class="td2">Chalkboard, slate tiles, stone cladding</td></tr>
+							<tr><td class="td1">Thin iron or steel</td><td class="td1">5</td><td class="td1">20</td><td class="td1">10</td><td class="td1">Chain, steel shield, sword</td></tr>
+							<tr><td class="td2">Wood</td><td class="td2">5</td><td class="td2">20</td><td class="td2">10</td><td class="td2">Chest, simple door, table, tree trunk</td></tr>
+							<tr><td class="td1">Stone</td><td class="td1">7</td><td class="td1">28</td><td class="td1">14</td><td class="td1">Paving stone, statue</td></tr>
+							<tr><td class="td2">Iron or steel</td><td class="td2">9</td><td class="td2">36</td><td class="td2">18</td><td class="td2">Anvil, iron or steel armor, stove</td></tr>
+							<tr><td class="td1">Wooden structure</td><td class="td1">10</td><td class="td1">40</td><td class="td1">20</td><td class="td1">Reinforced door, wooden wall</td></tr>
+							<tr><td class="td2">Stone structure</td><td class="td2">14</td><td class="td2">56</td><td class="td2">28</td><td class="td2">Stone wall</td></tr>
+							<tr><td class="td1">Iron or steel structure</td><td class="td1">18</td><td class="td1">72</td><td class="td1">36</td><td class="td1">Iron plate wall</td></tr>
+						</table>
+					</div>
+				</div>
+
+<!-- Actions -->
+
+								<div id="Part4" class="tabcontent" style="max-width: 1600px;">
+									<div style="width: 50%; float:left">
+
+										<table class="tabla2">
+										 <tr><th class="td3" colspan="3">	FORCEFUL ACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	STRIKE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Attack	</td></table></td><td class="td1">	Attack with a weapon or unarmed attack.	</td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	ESCAPE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Attack	</td></table></td><td class="td2">	Attempt to get free when grabbed, restrained, or immobilized.<br> Uses unarmed attack modifier, Acrobatics, or Athletics.	</td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	FORCE OPEN	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Attack	</td></table></td><td class="td1"><span style="color:#B26873"><b>	ATHLETICS	</b></span> - Forcefully open a door, window, or container	</td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	GRAPPLE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Attack	</td></table></td><td class="td2"><span style="color:#B26873"><b>	ATHLETICS vs FORTITUDE	</b></span> - Grab an opponent with your free hand.</td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	SHOVE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Attack	</td></table></td><td class="td1"><span style="color:#B26873"><b>	ATHLETICS vs FORTITUDE	</b></span> - Push an opponent 5<span style="color:dimgray">(10)</span> feet away from you. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	TRIP	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Attack	</td></table></td><td class="td2"><span style="color:#B26873"><b>	ATHLETICS vs REFLEX	</b></span> - Knock an opponent prone. <span style="color:dimgray">(Crit: 1d6 damage)</span> </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	DISARM	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Attack	</td></table></td><td class="td1"><span style="color:#B26873"><b>	ATHLETICS VS REFLEX (TRAINED) </b></span> - Knock something out of an opponent’s grasp.<br>Until the start of its turn, the target gets a -2 circ. penalty on checks using the object,<br>and attempts to Disarm the target gain a +2 circ. bonus. <span style="color:dimgray">(Crit: target drops the item.)</span> </td></tr>
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	MAGICAL ACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	CAST A SPELL <span style="color:dimgray">(usually)</span>	</b> <img src="2action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits3"><td>	Variable	</td></table></td><td class="td1"> Cast a spell you have prepared or in your repertoire.<br> <span style="background-color:#5D0100;color:white">MANIPULATE</span> for Material, Somatic or Focus components.<br> <span style="background-color:#B26873;color:white">CONCENTRATE</span> for Verbal components </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	DISMISS	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"> End one spell or item effect. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	SUSTAIN	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"> Extend one spell or item effect until the end of your next turn. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	IDENTIFY SPELL	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"> <span style="color:#B26873"><b>	*TRADITON	</b></span> Identify a spell that you witnessed being cast. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	RECOGNIZE SPELL	</b> <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>		</td></table></td><td class="td1"><span style="color:#B26873"><b>	*TRADITON	</b></span><span style="color:#5D0100"><b>(FEAT)</b></span> - Identify a spell being cast within line of sight. </td></tr>
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	DEFENSIVE ACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:200px"> <b>	AVERT GAZE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1" style="width:80px"><table id="traits2"><td>		</td></table></td><td class="td1"> Get a +2 circumstance bonus against visual abilities. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	RAISE A SHIELD / PARRY	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>		</td></table></td><td class="td2"> Put up a shield (or parry weapon) to get its bonus to AC (+2 AC for most shields). </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	TAKE COVER	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>		</td></table></td><td class="td1"> Gain cover +2, or get greater cover +4 if you have cover. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	SHIELD BLOCK	</b> <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>		</td></table></td><td class="td2"> </span><span style="color:#5D0100"><b>(FEAT)</b></span> - Reduces the damage  of a physical attack by the raised shield's Hardness,<br> then both you and the shield take any remaining damage. </td></tr>
+
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	MORE CONFLICT FOCUSED ACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	DELAY	</b> <img src="free_action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>		</td></table></td><td class="td1"> Delay the start of your turn; take your turn later. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	READY	</b> <img src="2action.png" style="width:25px;vertical-align: middle;"> + <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"> Prepare to take a single/free action as a reaction with a given trigger. <span style="color:dimgray">(save MAP)</span> </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	CREATE A DIVERSION	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits3"><td>	Variable	</td></table></td><td class="td1"><span style="color:#B26873"><b>	DECEPTION	</b></span> - Use a diversion to temporarily become hidden. <span style="color:dimgray">(targets wise up)</span><br> <span style="background-color:#5D0100;color:white">MANIPULATE</span> for a gesture or trick. <br><span style="background-color:#5D0100;color:white">AUDITORY</span> & <span style="background-color:#5D0100;color:white">LINGUISTIC</span> for distracting words. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	FEINT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>		</td></table></td><td class="td2"><span style="color:#B26873"><b>	DECEPTION (TRAINED)	</b></span> - Leave an opponent flat-footed to your attack. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	BON MOT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	DIPLOMACY VS WILL	</b></span><span style="color:#5D0100"><b>(FEAT)</b></span> - Distract a foe with a witty quip.<br> Target takes a -2<span style="color:dimgray">(-3)</span> status penalty to Perception and Will saves for 1 minute. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	DEMORALIZE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	INTIMIDATION vs WILL	</b></span> - Shake an enemy’s resolve. <span style="color:dimgray">(10 minutes CD on target)</span><br>Target becomes Frightened 1<span style="color:dimgray">(2)</span> = -1<span style="color:dimgray">(-2)</span> status penalty on checks and DCs.</td></tr>
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	CLOAK AND DAGGER INTERACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	POINT OUT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1">Indicate the location of a creature to your allies. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	CREATE A DIVERSION	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits3"><td>	Variable	</td></table></td><td class="td2"><span style="color:#B26873"><b>	DECEPTION	</b></span> - Use a diversion to temporarily become hidden. <span style="color:dimgray">(targets wise up)</span><br> <span style="background-color:#5D0100;color:white">MANIPULATE</span> for a gesture or trick. <br><span style="background-color:#5D0100;color:white">AUDITORY</span> & <span style="background-color:#5D0100;color:white">LINGUISTIC</span> for distracting words. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	LIE	</b> <img src="3action.png" style="width:25px;vertical-align: middle;">+</td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	DECEPTION (SECRET)</b></span> - Fool someone with an untruth. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	SENSE MOTIVE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	PERCEPTION (SECRET)</b></span> - Detect abnormal behavior and true intent. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	SEEK	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	PERCEPTION (SECRET)</b></span> - Scan an area for signs of creatures or objects. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	HIDE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>		</td></table></td><td class="td2"><span style="color:#B26873"><b>	STEALTH (SECRET)</b></span> - Use cover or concealment to become hidden. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	CONCEAL AN OBJECT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	STEALTH (SECRET)</b></span>  - Hide an object of light bulk. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	PALM AN OBJECT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	 THIEVERY (SECRET)</b></span> - Palm an unattended object of negligible bulk. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	STEAL	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	 THIEVERY (SECRET)</b></span> - Steal an object of negligible bulk from a creature. </td></tr>
+									 </table>
+
+									</div>
+
+									<div style="width: 50%; display: inline-block">
+
+										<table class="tabla2">
+										 <tr><th class="td3" colspan="3">	MOVEMENT ACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	STRIDE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1">Move up to your Speed. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	STEP	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2">Move 5 feet without triggering reactions. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	LEAP	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1">Jump horizontally 10 feet (if speed is 15+) or up to 15 feet (if speed is 30+).<br> Or jump vertically 3 feet and horizontally 5 feet. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	DROP PRONE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2">Fall prone. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	CRAWL	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1">Move 5 feet while prone </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	STAND	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2">Stand up from prone. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	SNEAK	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1"><span style="color:#B26873"><b>	STEALTH (SECRET)	</b></span>  - Move while being undetected. (5' per 10' speed) </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	GRAB AN EDGE	</b> <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	REFLEX vs CLIMB DC	</b></span> - Catch something to stop a fall. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	ARREST A FALL	</b> <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>		</td></table></td><td class="td1"><span style="color:#B26873"><b>	ACROBATICS vs DC 15	</b></span> - Slow your fall while flying. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	BALANCE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2"><span style="color:#B26873"><b>	ACROBATICS	</b></span> - Move across a narrow surface or uneven ground. <span style="color:dimgray">(crit: full speed)</span> </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	TUMBLE THROUGH	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1"><span style="color:#B26873"><b>	ACROBATICS vs REFLEX	</b></span> - Move through the space of one enemy. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	MANEUVER IN FLIGHT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2"><span style="color:#B26873"><b>	ACROBATICS (TRAINED)	</b></span> - Perform a difficult maneuver while flying. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	CLIMB	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1"><span style="color:#B26873"><b>	ATHLETICS	</b></span> - Move up, down, or across an incline. (5' per 20' speed; +5' on crit) </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	HIGH JUMP	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2"><span style="color:#B26873"><b>	ATHLETICS vs DC 30	</b></span> - Stride 10+ feet and then jump vertically 5 feet<br> <span style="color:dimgray">(Crit: vertically 8 feet, or vertically 5 feet and horizontally 10 feet)</span> </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	LONG JUMP	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1"><span style="color:#B26873"><b>	ATHLETICS vs DISTANCE IN FEET	</b></span> - Stride 10+ feet and then jump the distance </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	SWIM	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2"><span style="color:#B26873"><b>	ATHLETICS	</b></span> - Propel yourself through water. (5'+ 5' per 20' speed; +5' on crit) </td></tr>
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	OBJECT INTERACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	ACTIVATE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"> + or <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits3"><td>	Variable	</td></table></td><td class="td1">Call forth the effect of an item by properly activating it<br> <span style="background-color:#5D0100;color:white">MANIPULATE</span> for Interact activations.<br> <span style="background-color:#5D0100;color:white">CONCENTRATE</span> for Command or Envision activations. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	TRICK MAGIC ITEM	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	*TRADITON	</b></span><span style="color:#5D0100"><b>(FEAT)</b></span> - Temporarily grants you the ability to use the item. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	INVEST AN ITEM	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"> + </td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1">You invest your energy in an item to benefit from its constant magical <br> abilities. You can invest no more than 10 items per day. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	INTERACT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2">Grab an object, open a door, draw an item, or do a similar action. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	RELEASE	</b> <img src="free_action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1">Release something you’re holding without triggering reactions. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	DISABLE DEVICE	</b> <img src="2action.png" style="width:25px;vertical-align: middle;"> + </td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	THIEVERY (TRAINED)	</b></span> - Disarm a trap or another complex device </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	PICK A LOCK	</b> <img src="2action.png" style="width:25px;vertical-align: middle;"> + </td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	THIEVERY (TRAINED)	</b></span> - Open a lock without a key. </td></tr>
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	MEDICAL ACTIVITIES	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	FIRST AID	</b> <img src="2action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	MEDICINE	</b></span> - Perform first aid on a dying or bleeding creature.<br><span style="color:#B26873"><b>	RECOVERY DC + 5	</b></span>(usually 15 + dying condition); or <span style="color:#B26873"><b>BLEED DC.</b></span> </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	TREAT POISON	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	MEDICINE (TRAINED)	</b></span> - Grants a +2<span style="color:dimgray">(+4)</span> circ. bonus to the next save vs poison. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	BATTLE MEDICINE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	MEDICINE	</b></span><span style="color:#5D0100"><b>(FEAT)</b></span> - Quickly heal in combat. <span style="color:dimgray">(24 hours CD on target)</span><br> <span style="color:#B26873"><b>	DC 15	</b></span> : 2d8<span style="color:dimgray">(4d8)</span> HP. (<span style="color:#B26873"><b>E-DC 20</b></span> : +10 HP; <span style="color:#B26873"><b>M-DC</b></span> 30 : +30 HP; <span style="color:#B26873"><b>L-DC</b></span> 40 : +50 HP) </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	TREAT WOUND	<span style="color:dimgray;margin-left:15px;"> 10 MIN </span></b> </td><td class="td2"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	MEDICINE (TRAINED)	</b></span>  - Heal one injured living creature. <span style="color:dimgray">(1 hour CD on target)</span> </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	TREAT DISEASE	<span style="color:dimgray;margin-left:8px;"> 8 HOURS </span></b> </td><td class="td1"><table id="traits2"><td>	Manipulate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	MEDICINE (TRAINED)	</b></span>  - Grants a +2<span style="color:dimgray">(+4)</span> circ. bonus to the next save vs disease. </td></tr>
+									 </table>
+
+									 <table class="tabla2">
+										 <tr><th class="td3" colspan="3">	OTHER ACTIONS	</th></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	AID	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"> + <img src="reaction.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>		</td></table></td><td class="td1"><span style="color:#B26873"><b>	DC 20	</b></span> check to grant a +1 circ. bonus. <span style="color:dimgray">(Crit: +2; Master: +3; Legend: +4)</span> </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	RECALL KNOWLEDGE	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	(SECRET)	</b></span> - Remember a bit of knowledge about the subject. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	REQUEST	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	DIPLOMACY 	</b></span> - Make a request of a friendly or helpful creature. </td></tr>
+										 <tr><td class="td2" style="width:180px"> <b>	<span style="font-size:11px"> COMMAND AN ANIMAL </span>	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"><span style="color:#B26873"><b>	NATURE	</b></span> - Issue an order to an animal. </td></tr>
+										 <tr><td class="td1" style="width:180px"> <b>	PERFORM	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"><span style="color:#B26873"><b>	PERFORMANCE	</b></span> - Make a brief performance (song, dance, joke). </td></tr>
+			 							 <tr><td class="td2" style="width:180px"> <b>	MOUNT	</b> <img src="1action.png" style="width:25px;vertical-align: middle;"></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2">Get on an allied animal bigger than you to ride it. </td></tr>
+									 </table>
+
+									 <br>
+									 <br>
+									 <br>
+									 <br>
+
+									</div>
+								</div>
+
+<!-- Activities -->
+
+								<div id="Part5" class="tabcontent" style="max-width: 1600px;">
+									<div style="width: 50%; float:left">
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">COMMON EXPLORATION ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> FOLLOW THE EXPERT </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> Get a circumstance bonus from a willing expert ally performing a similar task. <br> You can also add your level to your proficiency bonus even if untrained. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> REFOCUS </b> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2" style="width:60px;color:dimgray">10 MIN</td><td class="td2"> Regain your first focus point. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> REPAIR </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray">10 MIN</td><td class="td1"> <span style="color:#B26873"><b> CRAFTING VS DC ITEM	</b></span> - Repair a damaged item.</td></tr>
+											<tr><td class="td2" style="width:185px"> <b> TREAT WOUNDS </b> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2" style="width:60px;color:dimgray">10 MIN</td><td class="td2"> <span style="color:#B26873"><b> MEDICINE(TRAINED) </b></span> - Heal and remove the wounded condition.</td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">TRAVELING ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> HUSTLE </b> </td><td class="td1"><table id="traits2"><td>	Move </td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> Double your travel speed for 10 × <span style="color:#B26873"><b> Con.Mod.</b></span><span style="color:dimgray"><b>(min 1)</b></span> minutes.</td></tr>
+											<tr><td class="td2" style="width:185px"> <b> SQUEEZE </b> </td><td class="td2"><table id="traits2"><td>	Move </td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> <span style="color:#B26873"><b> ACROBATIC(TRAINED) </b></span> - Squeeze 5'/min through a space you can barely fit through. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">TRAVELING ACTIVITIES MEANWHILE MOVING AT HALF SPEED OR SLOWER</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> AVOID NOTICE </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> <span style="color:#B26873"><b> STEALTH(SECRET) </b></span> - Sneak </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> COVER TRACKS </b> <img src="1action.png" style="width:25px;vertical-align: middle;"> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"><table id="traits2"><td>	Move	</td></table></td><td class="td2"><span style="color:#B26873"><b> SURVIVAL(TRAINED)</b></span> - Cover your tracks.</td></tr>
+											<tr><td class="td1" style="width:185px"> <b> TRACK </b> <img src="1action.png" style="width:25px;vertical-align: middle;"> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1"><table id="traits2"><td>	Move	</td></table></td><td class="td1"><span style="color:#B26873"><b> SURVIVAL(TRAINED)</b></span> - Follow tracks.</td></tr>
+											<tr><td class="td2" style="width:185px"> <b> DEFEND </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> <u>Raise a Shield</u> before first turn of combat. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> REPEAT A SPELL </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> Constantly <u>Activate an Item</u> or <u>Cast a Spell</u> or <u>Sustain an Effect</u>. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> SCOUT </b> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> Grants the whole party a +1 circumstance bonus to initiative roll. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> INVESTIGATE </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> <span style="color:#B26873"><b> (SECRET) </b></span> - Use <u>Recall Knowledge</u> on visible clues.</td></tr>
+											<tr><td class="td2" style="width:185px"> <b> SEARCH </b> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2" style="width:60px;color:dimgray">300' / 150'</td><td class="td2"> <span style="color:#B26873"><b> PERCEPTION(SECRET) </b></span> - Seek </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> DETECT MAGIC </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:70px;color:dimgray">300' / 150'</td><td class="td1" style="width:420px"> Constantly cast <u>Detect Magic</u>. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">OTHER ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> AFFIX A TALISMAN </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray">10 MIN</td><td class="td1"> Affix one talisman to one item. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> CALL COMPANION </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray">1 MIN</td><td class="td2"> Switch your active companion for another one of your animal companions. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> DECIPHER WRITING </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray">1+ MIN/P</td><td class="td1"> <span style="color:#B26873"><b> SOCIETY(TRAINED)(SECRET) </b></span> - Decipher a complicated or esoteric writing. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> IDENTIFY ALCHEMY </b> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2" style="width:60px;color:dimgray">10 MIN</td><td class="td2"> <span style="color:#B26873"><b> CRAFTING(TRAINED)(SECRET) </b></span> - Identify an alchemical item.</td></tr>
+											<tr><td class="td1" style="width:185px"> <b> IDENTIFY MAGIC </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray">10 MIN</td><td class="td1"> <span style="color:#B26873"><b> MAGICAL TRAINING(TRAINED)(SECRET) </b></span> - Identify a magical aura.</td></tr>
+											<tr><td class="td2" style="width:185px"> <b> IMPERSONATE </b> <span style="color:dimgray;margin-left:20px"> 10 MIN </span> </td><td class="td2"><table id="traits2"><td>	Manipulate </td></table></td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2"> <span style="color:#B26873"><b> DECEPTION(SECRET) </b></span> - Create a disguise. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> PREPARE CAMPSITE </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray">2 HOURS</td><td class="td1"> Search for a safe and secure location and then setup a campsite. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> PURSUE A LEAD </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray">1 MIN</td><td class="td2"> <span style="color:#0047AB"><b> INVESTIGATOR </b></span> - Examine the details of one potential clue related to the target. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> SENSE DIRECTION </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray">1 MIN</td><td class="td1"> <span style="color:#B26873"><b> SURVIVAL(SECRET) </b></span> - Stay oriented in the wild. </td></tr>
+										</table>
+
+									</div>
+
+									<div style="width: 50%; display: inline-block">
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">SOCIAL ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> COERCE </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray">1+ MIN</td><td class="td1"> <span style="color:#B26873"><b> INTIMIDATION vs WILL	</b></span> - Bully a creature into doing what you want. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> GATHER INFORMATION </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:70px;color:dimgray">2+ HOURS</td><td class="td2"> <span style="color:#B26873"><b> DIPLOMACY(SECRET)	</b></span> - Canvass an area to learn about something specific. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> MAKE AN IMPRESSION </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray">1+ MIN</td><td class="td1"> <span style="color:#B26873"><b> DIPLOMACY vs WILL </b></span> - Temporarily improve the target's attitude. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">MAGICAL ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> BORROW AN ARCANE SPELL </b> </td><td class="td1"><table id="traits2"><td>  </td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> <span style="color:#B26873"><b> MAGICAL TRADITION(TRAINED)	</b></span> - Prepare a spell from a spellbook or scroll </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> LEARN A SPELL </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray">1H/LEVEL</td><td class="td2"> <span style="color:#B26873"><b> MAGICAL TRADITION(TRAINED)	</b></span> - Learn a spell from a spellbook or scroll. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">COMMON DOWNTIME ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> CRAFT </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray"> DAILY </td><td class="td1"> <span style="color:#B26873"><b> CRAFTING(TRAINED)	</b></span> - Make an item from raw materials. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> EARN INCOME </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray">DAILY</td><td class="td2"> <span style="color:#B26873"><b> SKILL(TRAINED) </b></span> - Earn money. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> SUBSIST </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:70px;color:dimgray">8+ HOURS</td><td class="td1"> <span style="color:#B26873"><b> SOCIETY / SURVIVAL </b></span> - Provide yourself subsistence level food and shelter. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> LONG TERM REST </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:70px;color:dimgray">24 HOURS</td><td class="td2"> Regain 2 × Level × <span style="color:#B26873"><b> Con.Mod.</b></span><span style="color:dimgray"><b>(min 1)</b></span> Hit Points. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> TREAT DISEASE </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray">8 HOURS</td><td class="td1"> <span style="color:#B26873"><b> MEDICINE(TRAINED) </b></span> - Grants a +2 circ. bonus to the next save vs disease. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">SPECIAL ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> CREATE FORGERY </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:70px;color:dimgray">1-7 DAYS</td><td class="td1"> <span style="color:#B26873"><b> SOCIETY(TRAINED)(SECRET) vs DC 20 </b></span> Create a forged document. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> LEARN NAME </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray">1 WEEK</td><td class="td2"> <span style="color:#0047AB"><b> (RARE) </b></span><span style="color:#B26873"><b> (SECRET) </b></span> - Try to discover the target's private names and true name.</td></tr>
+											<tr><td class="td1" style="width:185px"> <b> RETRAINING </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray">1 WEEK</td><td class="td1"> Change one of your chosen feats, skills or class features. </td></tr>
+										</table>
+
+										<table class="tabla2"> <tr><th class="td3" style="height:30px"><u>SUBSYSTEM ACTIVITIES</u></th></tr> </table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">INFLUENCE</th></tr>
+											<tr><td class="td1" style="width:160px"> <b> INFLUENCE </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> Make a favorable impression on an NPC to convince the NPC to support your cause. </td></tr>
+											<tr><td class="td2" style="width:160px"> <b> DISCOVER </b> </td><td class="td2"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> <span style="color:#B26873"><b> (SECRET) </b></span> - Watch or study an NPC to learn more about that NPC’s preferences. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">RESEARCH</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> RESEARCH </b> </td><td class="td1"><table id="traits2"><td>	Concentrate	</td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> Comb through information to learn more about the topic at hand. </td></tr>
+										</table>
+
+										<table class="tabla2">
+											<tr><th class="td3" colspan="4">INFILTRATION - PREPARATION ACTIVITIES</th></tr>
+											<tr><td class="td1" style="width:185px"> <b> GOSSIP </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> <span style="color:#B26873"><b> DIPLOMACY(SECRET) </b></span> - Seek out rumors about the target. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> GAIN CONTACT </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> <span style="color:#B26873"><b> DIPLOMACY / SOCIETY / LORE </b></span> - Try to find a useful contact.</td></tr>
+											<tr><td class="td1" style="width:185px"> <b> BRIBE CONTACT </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> <span style="color:#B26873"><b> DECEPTION / DIPLOMACY(SECRET) </b></span> - Offer a bribe to your contact.</td></tr>
+											<tr><td class="td2" style="width:185px"> <b> SCOUT LOCATION </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> <span style="color:#B26873"><b> PERCEPTION / SOCIETY / STEALTH (SECRET) </b></span> - Spend time observing the target. </td></tr>
+											<tr><td class="td1" style="width:185px"> <b> FORGE DOCUMENTS </b> </td><td class="td1"><table id="traits2"><td>	 </td></table></td><td class="td1" style="width:60px;color:dimgray"></td><td class="td1"> <span style="color:#B26873"><b> SOCIETY(SECRET) </b></span> - Prepare a convincing forgery prop. </td></tr>
+											<tr><td class="td2" style="width:185px"> <b> SECURE DISGUISES </b> </td><td class="td2"><table id="traits2"><td>	 </td></table></td><td class="td2" style="width:60px;color:dimgray"></td><td class="td2"> <span style="color:#B26873"><b> CRAFTING / DECEPTION / PERFORMANCE / SOCIETY </b></span> - Procure or create disguises. </td></tr>
+										</table>
+
+
+									</div>
+								</div>
+
+<!-- Encounter Managment -->
+
+				<div id="Part6" class="tabcontent">
+					<div style="float: left; margin-left:100px;margin-top:50px;">
+						<header style="font-size:30px">Encounter Budget</header>
+						<table class="tablacentral">
+							<tr><th class="td3">Threat</th><th class="td3">XP Budget</th><th class="td3">Character Adjustment</th></tr>
+							<tr><td class="td1">Trivial</td><td class="td1">40 or less</td><td class="td1">10 or less</td></tr>
+							<tr><td class="td2">Low</td><td class="td2">60</td><td class="td2">15</td></tr>
+							<tr><td class="td1">Moderate</td><td class="td1">80</td><td class="td1">20</td></tr>
+							<tr><td class="td2">Severe</td><td class="td2">120</td><td class="td2">30</td></tr>
+							<tr><td class="td1">Extreme</td><td class="td1">160</td><td class="td1">40</td></tr>
+						</table>
+					</div>
+
+					<div style="margin-left:600px">
+						<header style="font-size:30px">Creature XP and Role</header>
+						<table class="tablacentral">
+							<tr><th class="td3">Creature level</th><th class="td3">XP</th><th class="td3">Suggested Role</th></tr>
+							<tr><td class="td1">Party level -4</td><td class="td1">10</td><td class="td1">Low-threat lackey</td></tr>
+							<tr><td class="td2">Party level -3</td><td class="td2">15</td><td class="td2">Low- or moderate-threat lackey</td></tr>
+							<tr><td class="td1">Party level -2</td><td class="td1">20</td><td class="td1">Any lackey or standard creature</td></tr>
+							<tr><td class="td2">Party level -1</td><td class="td2">30</td><td class="td2">Any standard creature</td></tr>
+							<tr><td class="td1">Party level </td><td class="td1">40</td><td class="td1">Any standard creature or low-threat boss</td></tr>
+							<tr><td class="td2">Party level +1</td><td class="td2">60</td><td class="td2">Low- or moderate-threat boss</td></tr>
+							<tr><td class="td1">Party level +2</td><td class="td1">80</td><td class="td1">Moderate- or severe-threat boss</td></tr>
+							<tr><td class="td2">Party level +3</td><td class="td2">120</td><td class="td2">Severe- or extreme-threat boss</td></tr>
+							<tr><td class="td1">Party level +4</td><td class="td1">160</td><td class="td1">Extreme-threat solo boss</td></tr>
+						</table>
+					</div>
+				</div>
+
+<!-- Variant Rules -->
+
+				<div class="hojavertical">
+					<header>Variant Rules</header>
+
+					<h1>Aid</h1>
+					<br>
+					The base DC for Aid is the <b>easy DC</b> for that lvl. So for example if you want to aid in attacking a lvl 1 creature the DC would be 13. If the creature were to be lvl 10 the DC would be 25.
+
+					<h1>Revised Crafting</h1>
+					<br>
+					What items you can make depends on your lvl of training.
+					<ul style="list-style-type:circle">
+
+						<li>► Trained up to lvl 8</li>
+						<li>► Expert up to lvl 12</li>
+						<li>► Master up to lvl 16</li>
+						<li>► Legendary up to lvl 20</li>
+					</ul>
+
+					You can reduce the base 2 days to craft by applying the DC templates.
+					<br>
+					- 2 days: no adjustment
+					<br>
+					- 1 days: hard adjustment (+2)
+					<br>
+					- 8 hours: very hard (+5)
+					<br>
+					- 4 hours: incredibly hard (+10)
+					<br>
+					<br>
+					If you spend double the amount of time you spent crafting the item you reduce the cost by 10%, you can do this twice to further reduce the cost to 20%. If you roll a critical success on the crafting check you can reduce the cost to 20% with just double the time.
+
+					<h1>Treatment Diseases/Curses</h1>
+					<br>
+					If a skill or spell is used to counteract or remove a disease, curse or similar effect and the result is a failure, the afflicted creature becomes <b>immune</b> to any other treatmens for the next <b>3 days</b>. Exceptionally, another treatment can be provided within that 3-day period, but the counteract <b>rank increases by 1 and the DC by 2</b>.
+					<br>
+					<br>
+					On a <b>critical failure</b>, the effects of the disease or curse are <b>aggravated</b>. Diseases increase their <b>stage by 1</b>. Curses, depending on their nature, become faster, more damaging or punishing. They could even jump from the cursed creature to the "healer". Ultimately, it is up to the GM how a curse becomes more dire on a critical failure.
+					</div>
+
+				<div class="hojavertical">
+
+					<h1>Miscelaneous</h1>
+					<br>
+					<ul>
+						<li>► <b>Incapacitation trait</b> only applies on a <b>critical failure</b>. If an incapacitation effect lasts for 3 rounds or more, the <b>duration is reduced to 2 rounds</b> when a creature is <b>higher level</b>.</li>
+						<br>
+						<li>► You can use <b>Specific Lores</b> for tasks related to that lore (like steering a ship with sailor lore or barganing with mercantile lore). This doesn't work for generic lores like esoteric lore or loremaster lore.</b></li>
+						<br>
+						<li>► Having <b>high ground</b> gives you <b>lesser cover</b>. As long as you are standing on high-ground at <b>least 10 feet</b> above a target, you can treat them as <b>off-guard</b> to you and they get a <b>-1 circumstance penalty to their reflex saves</b> against abilities or spells you cast. Going uphill or upstairs is <b>difficult terrain</b>.</li>
+						<br>
+						<li>► <b>Aid bonus</b> is not longer tied to training. A crit is +4, a success is +2, a failure is +1, a crit fail is -1.</li>
+						<br>
+						<li>► <b>Ready</b> takes an <b>amount of actions equal to the activity</b> that you are preparing for to a maximun of 2 actions.</li>
+						<br>
+						<li>► <b>Falling on a creature</b> uses your <b>class DC</b> instead of the DC 15.</li>
+						<br>
+						<li>► Using an <b>action to trigger a combat</b> follows the same rule as baldurs gate.</li>
+						<br>
+
+
+						<hr>
+
+						<h2> Casters </h2>
+						<br>
+						<li>► At <b>lvl 5/13 casters</b> gain a <b>+1/+2 to spell attacks/DC</b> and martials gain the same bonus to class DC</li>
+						<br>
+						<li>► <b>Summoning spells</b> are permanently <b>heightened +1</b></li>
+						<br>
+						<li>► When <b>sustaining a summon spell</b>, you can use <b>2 actions</b> to give the summon <b>3 actions</b> instead of 2 actions. You may also use a <b> reaction</b> to give it to the summoned creature.</b></li>
+						<br>
+						<li>► <b>Learning a spell doesn't cost money</b>, it just requires a <b>check</b>. <b>Magical Shorthand feat</b> reduces the learn a <b>spell dc for uncommon, rare and unique spells</b> to the normal DC they would have at that level.</li>
+						<br>
+						<li>► <b>Prepared casters can change an amount of spells equal to spell-casting ability modifiers during a refocus</b>; Spell substitution wizard gets the <b>consult Tome feat</b> and the <b>turn the pages feat</b> when they meet the level requirement.</li>
+						<br>
+						<li>► <b>Casting a buff spell</b> near enemies will <b>start initiative</b> and allow them to roll <b>perception</b> to notice.</li>
+						<br>
+						<li>► You can add <B>any spell of a single tradition</b> to a <b>staff</b> as long as you cast it during it's <b>creation/modification</b>.</li>
+						<br>
+						<li>► The <b>repulsion</b> spell is <b>sustained</b>.</li>
+						<br>
+						<li>► The <b>steady spellcasting feat</b> has it's <b>flat DC reduced to 10</b> and on a <b>failure you don't loose the spellslot</b>.</li>
+						<br>
+
+					</ul>
+				</div>
+
+				<div class="hojavertical">
+
+					<ul>
+
+						<hr>
+
+						<h2> Items Rules </h2>
+						<li>► <b>Advanced weapons are now martial</b>. Very strong ones will be slightly nerfed.</li>
+						<br>
+						<li>► <b>Crossbows and firearms</b> increase the damage die steps by 1.</li>
+						<br>
+						<li>► Anyone can activate a <b>scroll/wand</b> with a check using their <b>spell DC or class DC</b>. The check is dependant on tradition but if they are a spellcaster they can treat it as if it was from their tradition.</li>
+						<br>
+						<li>► <b>Healing potions or healing alchemical items</b> have their healing increased by an amount equal to <b>twice their level</b>.</li>
+						<br>
+						<li>► You can <b>throw a potion of healing/elixir of life</b> with a range of 20ft. It heals for <b>half the amount of hit points</b> but has a <b>5ft emanation</b> around the target in which it applies the effects.</li>
+						<br>
+						<li>► <b>Transferring runes</b> if free of cost unless you are asking someone to do it.</li>
+						<br>
+						<li>► All <b>Shields</b> have the <b>Shove trait.</b></li>
+						<br>
+						<li>► Proficiency given by <b>Weapon Proficiency (feat)</b> automatically scales to your <b>highest level of Proficiency</b> as you level up.</li>
+						<br>
+
+						<hr>
+
+					</ul>
+
+				</div>
+
+				<div class="hojavertical">
+					<div class="bloque">
+
+						<h1 style="color: #002E8B">JL special rules</h1>
+
+						<h2 class="jl_hs">Crafting cost</h2
+						<ul>
+							<br>
+							<li style="background-color:lightblue">► Weapons & Shields</li>
+							<br>
+							<li>◯ Low grade</li>
+							<br>
+							<li class="sublist">● 1 ingot as base cost and an additional chunk for every bulk.</li>
+							<br>
+							<li>◯ Standard grade</li>
+							<br>
+							<li class="sublist">● If the ore is less than lvl 8, 8 ingots as base cost and ingot for every bulk.</li>
+							<li class="sublist">● If the ore is lvl 8 or higher, 1 ingot as base cost and an additional chunk for every bulk.</li>
+							<br>
+							<li>◯ High grade</li>
+							<br>
+							<li class="sublist">● If the ore is less than lvl 8, 130 ingots as a base cost and an additional 20 ingots for every bulk.</li>
+							<li class="sublist">● If the ore is less than lvl 17, 8 ingots base cost and an additional ingot for every bulk.</li>
+							<li class="sublist">● If the ore is lvl 17 or higher, 1 ingot base cost and an additional chunk for every bulk.</li>
+							<br>
+							<li style="background-color:lightblue">► Armor</li>
+							<br>
+							<li>◯ Low grade</li>
+							<br>
+							<li class="sublist">● 2 ingot base cost and an additional chunk for every bulk.</li>
+							<br>
+							<li>◯ Standard grade</li>
+							<br>
+							<li class="sublist">● If the ore is less than lvl 8, 10 ingots as a base cost and an additional ingot for every bulk.</li>
+							<li class="sublist">● If the ore is lvl 8 or higher, 2 ingots as base cost and an additional chunk for every bulk.</li>
+							<br>
+							<li>◯ High grade</li>
+							<br>
+							<li class="sublist">● If the ore is less than lvl 8, 150 ingots as a base cost and an additional 15 ingots for every bulk.</li>
+							<li class="sublist">● If the ore is less than lvl 17, 10 ingots as a base cost and an additional ingot for every bulk.</li>
+							<li class="sublist">● If the ore is lvl 17 or higher, 2 ingot as a base cost and an additional chunk for every bulk.</li>
+							<br>
+						</ul>
+					</div>
+			</div>
+
+				<!-- Página para nuevas feats
+				</div>
+
+				<div class="hojavertical">
+					#######EJEMPLO DE NUEVA FEAT#######
+					<header>New Feats</header>
+					<br>
+					<div class="feats"><span id="feats">Armor Expertise <span style="float:right">Feat 13</span></span></div>
+					<table id="traits"><td>General</td></table>
+					<br>
+					<span style="clear: left;display:block;">Prerequisite: Armor proficiency.</span>
+					<hr>
+					Your proficiency rank given by <b>Armor Proficiency</b> increases to expert.
+				</div>
+				-->
+    </body>
+</html>

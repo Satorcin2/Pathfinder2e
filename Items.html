@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<!--
+Tabla Vacía de ejemplo
+
+<table class="tablacentral2">
+  <tr><th class="td3">Name</th><th class="td3">Rarity</th><th class="td3">Trait</th><th class="td3">Item Subcategory</th><th class="td3">Level</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+  <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td></tr>
+  <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td></tr>
+  <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td></tr>
+  <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td></tr>
+</table>
+
+-->
+
+<html>
+	<head>
+		<link rel="stylesheet" href="style.css">
+		<title>Pathfinder 2e</title>
+		<meta name="author" content="SATO" >
+		<meta name="copyright" content="">
+		<meta name="keywords" content="">
+		<meta name="description" content="Pathfinder 2e Homebrew Rules">
+		<meta name="ROBOTS" content="NOINDEX, NOFOLLOW">
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8">
+		<meta http-equiv="content-style-type" content="text/css">
+		<meta http-equiv="expires" content="0">
+		<script type="text/javascript" src="myscripts.js"></script>
+	</head>
+	<style>
+		body {
+			/*background: linear-gradient(to right, #6814cd 0%, #3163f3 100%);*/
+			background-image: url(Treasure_Vault.png);
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			background-size: 100% 100%;
+			font: normal 18px/1.5 Helvetica, sans-serif;
+		}
+	</style>
+		<body>
+
+			<button onclick="Hide()">Hide pages</button>
+
+			<p id="principal_header">Pathfinder Second Edition</p>
+
+				<div class="hojahorizontal">
+
+					<header>Alchemical Items and Consumables</header>
+					<br>
+					<table><th>☼ =► Uncommon</th></table>
+					<br>
+
+          <h1>Elixirs</h1>
+          <br>
+
+          <table class="tablacentral2">
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><td class="td1">Antidote</td><td class="td1">1 , 6 , 10 , 14</td><td class="td1">against poisons</td><td class="td1">3 , 35 , 160 , 675</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=80">HERE</a></td></tr>
+            <tr><td class="td2">Antiplague</td><td class="td2">1 , 6 , 10 , 14</td><td class="td2">against diseases</td><td class="td2">3 , 35 , 160 , 675</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=81">HERE</a></td></tr>
+            <tr><td class="td1">Cheetah's Elixir</td><td class="td1">1 , 5 , 9</td><td class="td1">gives status speed</td><td class="td1">3 , 25 , 110</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=86">HERE</a></td></tr>
+            <tr><td class="td2">Elixir of Life</td><td class="td2">1 , 5 , 9 , 13 , 15 , 19</td><td class="td2">heals and bonus against poisons/diseases</td><td class="td2">3 , 30 , 150 , 600 ,1300 , 8000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td1">Leaper's Elixir</td><td class="td1">1 , 7</td><td class="td1">Jump</td><td class="td1">3 , 55 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=95">HERE</a></td></tr>
+						<tr><td class="td2">Sanguine Mutagen</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">boost fort and reflex saves</td><td class="td2">3 , 12 , 300 , 3000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1964">HERE</a></td></tr>
+            <tr><td class="td1">Cognitive Mutagen</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Int checks and Recall Knowledge</td><td class="td1">4 , 12 , 300 , 3000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=87">HERE</a></td></tr>
+						<tr><td class="td2">Drakeheart Mutagen</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Gives AC and Perception bonus</td><td class="td2">4 , 12 , 300 , 3000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=688">HERE</a></td></tr>
+            <tr><td class="td1">Energy Mutagen</td><td class="td1">1 , 3* , 11 , 17</td><td class="td1">Resistance to 1 type of energy</td><td class="td1">4 , 12 , 300 , 3000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1962">HERE</a></td></tr>
+						<tr><td class="td2">Juggernaut Mutagen</td><td class="td2">1 , 3 , 11* , 17</td><td class="td2">Bonus fort saves</td><td class="td2">4 , 12 , 300 , 3000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=94">HERE</a></td></tr>
+            <tr><td class="td1">Numbing Tonic</td><td class="td1">1 , 5 , 9* , 13 , 16 , 19</td><td class="td1">Temp each turn</td><td class="td1">4 , 30 , 150 , 600 , 1400 , 8000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1963">HERE</a></td></tr>
+						<tr><td class="td2">Quicksilver Mutagen</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2"> Bonus dex attacks/Reflex/speed</td><td class="td2">4 , 12 , 300 , 3000 gp </td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=97">HERE</a></td></tr>
+            <tr><td class="td1">Serene Mutagen</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Wis checks/Will saves (+ mental)</td><td class="td1">4 , 12 , 300 , 3000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=100">HERE</a></td></tr>
+						<tr><td class="td2">Silvertongue Mutagen</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Cha checks</td><td class="td2">4 , 12 , 300 , 3000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=101">HERE</a></td></tr>
+						<tr><td class="td1">Darkvision Elixir</td><td class="td1">2 , 4* , 8</td><td class="td1">Gives darkvision</td><td class="td1">6 , 11 , 90 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=89">HERE</a></td></tr>
+						<tr><td class="td2">Cat's Eye Elixir</td><td class="td2">2</td><td class="td2">Reduce concealed/hidden flat check</td><td class="td2">7 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=85">HERE</a></td></tr>
+						<tr><td class="td1">Comprehension Elixir</td><td class="td1">2 , 7*</td><td class="td1">Understand written common language</td><td class="td1">7 , 54 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=88">HERE</a></td></tr>
+						<tr><td class="td2">Soothing Tonic</td><td class="td2">2 , 5 , 10 , 17</td><td class="td2">Fast healing each turn</td><td class="td2">7 , 28 , 185 , 2700 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1965">HERE</a></td></tr>
+						<tr><td class="td1">Blood Booster</td><td class="td1">3 , 11 , 18</td><td class="td1">Resistant to  persistent bleed/poison dmg</td><td class="td1">9 , 225 , 3400 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1957">HERE</a></td></tr>
+						<tr><td class="td2">Mistform Elixir</td><td class="td2">4 , 6* , 10</td><td class="td2">Grants conceal</td><td class="td2">18 , 56 , 180 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=96">HERE</a></td></tr>
+						<tr><td class="td1">Malleable Mixture ☼</td><td class="td1">8 , 14</td><td class="td1">Boost save vs Grapple/Shove/Trip</td><td class="td1">75 , 750 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1263">HERE</a></td></tr>
+						<tr><td class="td2">Chromatic Jellyfish Oil</td><td class="td2">9 , 14 , 19</td><td class="td2">resistance to precision dmg and crits</td><td class="td2">120 , 800 , 5200 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1959">HERE</a></td></tr>
+
+          </table>
+
+				</div>
+
+				<div class="hojahorizontal">
+
+					<h1>Bombs</h1>
+          <br>
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><td class="td1">Acid Flask</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Acid splash dmg(persistent)</td><td class="td1">3 , 10 , 250 , 2500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=74">HERE</a></td></tr>
+						<tr><td class="td2">Goo Grenade ☼</td><td class="td2">1 , 3 , 11* , 17</td><td class="td2">Acid splash dmg and -speed</td><td class="td2">3 , 10 , 250 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1811">HERE</a></td></tr>
+            <tr><td class="td1">Alchemist's Fire</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Fire splash dmg</td><td class="td1">3 , 10 , 250 , 2500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=75">HERE</a></td></tr>
+            <tr><td class="td2">Blight Bomb</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Poison splash dmg</td><td class="td2">3 , 10 , 250 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=684">HERE</a></td></tr>
+            <tr><td class="td1">Pernicious Spore Bomb ☼</td><td class="td1">1 , 3* , 11 , 17</td><td class="td1">poison dmg/piercing persistent dmg and difficult terrain</td><td class="td1">3 , 10 , 250 , 2500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1515">HERE</a></td></tr>
+            <tr><td class="td2">Bottled Lightning</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Electricity splash dmg and flat-footed</td><td class="td2">3 , 10 , 250 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=76">HERE</a></td></tr>
+            <tr><td class="td1">Dread Ampoule</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Mental splash dmg and frighten</td><td class="td1">3 , 10 , 300 , 3000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=686">HERE</a></td></tr>
+						<tr><td class="td2">Frost Vial</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Cold splash dmg and -speed</td><td class="td2">3 , 10 , 250 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=77">HERE</a></td></tr>
+            <tr><td class="td1">Ghost Charge</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Positive splash dmg and enfeebled</td><td class="td1">3 , 10 , 250 , 2500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=687">HERE</a></td></tr>
+            <tr><td class="td2">Necrotic Bomb</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Negative splash dmg and sickened</td><td class="td2">3 , 10 , 250 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=938">HERE</a></td></tr>
+						<tr><td class="td1">Peshspine Grenade ☼</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Piercing dmg and stupefied</td><td class="td1">3 , 10 , 250 , 2500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=549">HERE</a></td></tr>
+            <tr><td class="td2">Tanglefoot Bag</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">-Speed or immobilized on crit</td><td class="td2">3 , 10 , 250 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=78">HERE</a></td></tr>
+						<tr><td class="td1">Blood Bomb ☼</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Persistent bleed dmg</td><td class="td1">4 , 11 ,275 , 2750 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2669">HERE</a></td></tr>
+						<tr><td class="td2">Junk Bomb ☼</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Slashing dmg and persistent bleed/slashing dmg</td><td class="td2">4 , 11 , 275 , 2750 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1459">HERE</a></td></tr>
+						<tr><td class="td1">Pressure Bomb ☼</td><td class="td1">1 , 3 , 11* , 17</td><td class="td1">Bludgeoning damage and push (prone on crit)</td><td class="td1">4 , 11 , 275 , 2750 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1460">HERE</a></td></tr>
+						<tr><td class="td2">Skunk Bomb</td><td class="td2">1 , 3 , 11 , 17</td><td class="td2">Poison damage and sickened (slow on fail)</td><td class="td2">4 , 12 , 240 , 2400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1906">HERE</a></td></tr>
+						<tr><td class="td1">Sulfur Bomb</td><td class="td1">1 , 3 , 11 , 17</td><td class="td1">Acid dmg and -1 to perception and attacks rolls</td><td class="td1">4 , 12 , 275 , 2750 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1257">HERE</a></td></tr>
+						<tr><td class="td2">Bottled Sunlight</td><td class="td2">2 , 4 , 12 , 18</td><td class="td2">Positive/fire dmg (best vs sunlight weakness)</td><td class="td2">7 , 20 , 360 , 4500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1532">HERE</a></td></tr>
+						<tr><td class="td1">Crystal Shards</td><td class="td1">4 , 12 , 18</td><td class="td1">Piercing dmg and caltrops</td><td class="td1">16 , 350 , 4000</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=685">HERE</a></td></tr>
+						<tr><td class="td2">Silver Orb ☼</td><td class="td2">5 , 12 , 18</td><td class="td2">Makes all attacks apply vulnerability to silver</td><td class="td2">30 , 400 , 5000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2523">HERE</a></td></tr>
+						<tr><td class="td1">Lodestone Bomb</td><td class="td1">12 , 18</td><td class="td1">Force dmg (persistent + clumsy + enfeebled vs METAL)</td><td class="td1">400 , 4500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1904">HERE</a></td></tr>
+
+          </table>
+
+				</div>
+
+				<div class="hojahorizontal">
+
+					<h1>Potions</h1>
+          <br>
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><td class="td1">Potion of Expeditious Retreat</td><td class="td1">1</td><td class="td1">fleeing 1 min and +40 speed</td><td class="td1">3 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=720">HERE</a></td></tr>
+            <tr><td class="td2">Healing Potion</td><td class="td2">1 , 3 , 6 , 12 , 18</td><td class="td2">Healing</td><td class="td2">4 , 12 , 50 , 400 , 5000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=186">HERE</a></td></tr>
+            <tr><td class="td1">Potion of Retaliation</td><td class="td1">1 , 3 , 6 , 12 , 18</td><td class="td1">Energy dmg on touch</td><td class="td1">4 , 12 , 50 , 400 , 5000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=721">HERE</a></td></tr>
+            <tr><td class="td2">Potion of Shared Memories</td><td class="td2">1</td><td class="td2">Share memories of an event</td><td class="td2">4 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=722">HERE</a></td></tr>
+            <tr><td class="td1">Antivenom Potion</td><td class="td1">2</td><td class="td1">DC 10 flat check persistent poison dmg</td><td class="td1">6 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=902">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Water Breathing</td><td class="td2">3</td><td class="td2">Water breathing</td><td class="td2">11 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=196">HERE</a></td></tr>
+						<tr><td class="td1">Bottled Omen</td><td class="td1">4</td><td class="td1">you can roll twice a saving throw</td><td class="td1">20 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1822">HERE</a></td></tr>
+						<tr><td class="td2">Invisibility Potion ☼</td><td class="td2">4</td><td class="td2">Grants invisibility for 10 min</td><td class="td2">20 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=187">HERE</a></td></tr>
+						<tr><td class="td1">Potion of Leaping</td><td class="td1">5</td><td class="td1">1st-level jump spell for 1 min</td><td class="td1">21 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=190">HERE</a></td></tr>
+						<tr><td class="td2">Tentacle Potion</td><td class="td2">6 , 10* , 14</td><td class="td2">it gives an extra limp</td><td class="td2">33 , 155 , 660 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2095">HERE</a></td></tr>
+						<tr><td class="td1">Truth Potion ☼</td><td class="td1">6</td><td class="td1">DC 19 Will save to tell the truth for 10 min</td><td class="td1">46 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=200">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Swimming</td><td class="td2">6 , 11</td><td class="td2">Swim speed = land speed</td><td class="td2">50 , 250 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=193">HERE</a></td></tr>
+						<tr><td class="td1">Empath's Cordial</td><td class="td1">7</td><td class="td1">Sense the presence of general emotions</td><td class="td1">65 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2083">HERE</a></td></tr>
+						<tr><td class="td2">Dragon's Breath Potion</td><td class="td2">7 , 12 , 17</td><td class="td2">Single action dragon breath</td><td class="td2">70 , 400 , 3000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=185">HERE</a></td></tr>
+						<tr><td class="td1">Faerie Dragon Liqueur</td><td class="td1">7 , 12 , 17</td><td class="td1">Dragon breath no dmg but stupified(slowed on fail)</td><td class="td1">70 , 400 , 3000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2085">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Quickness</td><td class="td2">8</td><td class="td2">Haste for 1 min</td><td class="td2">90</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=191">HERE</a></td></tr>
+						<tr><td class="td1">Roaring Potion</td><td class="td1">8 , 13 , 18</td><td class="td1">Breath of sonic dmg and frightened</td><td class="td1">90 , 550 , 3600 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2091">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Shared Life</td><td class="td2">8</td><td class="td2">Reaction to share ur pain</td><td class="td2">95</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1030">HERE</a></td></tr>
+						<tr><td class="td1">Potion of Flying</td><td class="td1">8 , 15</td><td class="td1">Fly Speed of 40 feet</td><td class="td1">100 , 1000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=189">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Minute Echoes</td><td class="td2">9</td><td class="td2">Hearing becomes a precise sense/+2 perception to hearing</td><td class="td2">125 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1028">HERE</a></td></tr>
+						<tr><td class="td1">Immovable Potion</td><td class="td1">10</td><td class="td1">Immobilized for 1 min DC 40</td><td class="td1">160 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2087">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Stable Form</td><td class="td2">10 , 16</td><td class="td2">Counteract to polymorph and transmutation effects</td><td class="td2">180 , 1800 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1029">HERE</a></td></tr>
+						<tr><td class="td1">Enigma-Sight Potion</td><td class="td1">11</td><td class="td1">Grants true seeing for 10 min</td><td class="td1">250 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2084">HERE</a></td></tr>
+						<tr><td class="td2">Dragonfly Potion ☼</td><td class="td2">12</td><td class="td2">Grants fly = land speed/not flanked by lower creatures</td><td class="td2">310 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1272">HERE</a></td></tr>
+						<tr><td class="td1">Potion of Tongues ☼</td><td class="td1">12</td><td class="td1">Speak and understand all languages for 4 hours</td><td class="td1">320</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=194">HERE</a></td></tr>
+						<tr><td class="td2">Rovagug's Mud</td><td class="td2">13 , 18</td><td class="td2">+2 item bonus to incapacitation saves</td><td class="td2">600 , 4800 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2092">HERE</a></td></tr>
+						<tr><td class="td1">Time Shield Potion</td><td class="td1">13</td><td class="td1">Stasis for  2d4 rounds</td><td class="td1">600 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=726">HERE</a></td></tr>
+						<tr><td class="td2">Potion of Undetectability</td><td class="td2">18</td><td class="td2">Greater invisibility for 10 min</td><td class="td2">4400 gp </td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=195">HERE</a></td></tr>
+
+          </table>
+
+				</div>
+
+				<div class="hojahorizontal">
+
+					<h1>Poisons</h1>
+					<br>
+					<table class="tablacentral2">
+
+						<tr><th class="td3">Name</th><th class="td3">Item Subcategory</th><th class="td3">Level</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+						<tr><th class="td3" colspan="5">INGESTED</th>
+
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+
+						<tr><th class="td3" colspan="5">INHALED</th>
+
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+
+						<tr><th class="td3" colspan="5">INJURY</th>
+
+						<tr><td class="td1">Giant Centipede Venom</td><td class="td1">1</td><td class="td1">poison damage, 2- flat footed</td><td class="td1">4 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=113">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+
+						<tr><th class="td3" colspan="5">CONTACT</th>
+
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+
+					</table>
+
+				</div>
+
+				<div class="hojahorizontal2">
+
+					<h1>Talismans</h1>
+          <br>
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Attachment</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><td class="td1">Owlbear Claw</td><td class="td1">Weapon</td><td class="td1">1</td><td class="td1">Triggering attack gains critical specialization</td><td class="td1">3 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=230">HERE</a></td></tr>
+						<tr><td class="td2">Mesmerizing Opal</td><td class="td2">Armor</td><td class="td2">2</td><td class="td2">Better feints</td><td class="td2">7 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=225">HERE</a></td></tr>
+            <tr><td class="td1">Sanitizing Pin ☼</td><td class="td1">Armor</td><td class="td1">2</td><td class="td1">+2 vs poison and disease</td><td class="td1">7 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2697">HERE</a></td></tr>
+            <tr><td class="td2">Feather Step Stone</td><td class="td2">Armor</td><td class="td2">3</td><td class="td2">Ignore any difficult terrain in that turn</td><td class="td2">8 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=212">HERE</a></td></tr>
+            <tr><td class="td1">Merciful Charm ☼</td><td class="td1">Weapon</td><td class="td1">3</td><td class="td1">nonlethal for 1 min</td><td class="td1">9 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1523">HERE</a></td></tr>
+            <tr><td class="td2">Snapleaf</td><td class="td2">Armor</td><td class="td2">3</td><td class="td2">feather fall and invisibility for 1 min or landing</td><td class="td2">9 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=512">HERE</a></td></tr>
+						<tr><td class="td1">Retrieval Prism</td><td class="td1">Armor</td><td class="td1">3 , 10</td><td class="td1">the attuned item immediately teleports into your hand</td><td class="td1">12 , 200 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1032">HERE</a></td></tr>
+						<tr><td class="td2">Lion Badge ☼</td><td class="td2">Armor</td><td class="td2">4</td><td class="td2">Reduce in 1 ur frightened</td><td class="td2">15 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1498">HERE</a></td></tr>
+						<tr><td class="td1">Sniper's Bead</td><td class="td1">Firearm/Crossbow</td><td class="td1">4 , 10 , 16</td><td class="td1">Range increment on range attack</td><td class="td1">16 , 160 , 1600 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1234">HERE</a></td></tr>
+						<tr><td class="td2">Bloodseeker Beak</td><td class="td2">Weapon</td><td class="td2">4</td><td class="td2">More dmg on flat footed, pesistent dmg -> sneak attack</td><td class="td2">20gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=201">HERE</a></td></tr>
+						<tr><td class="td1">Fear Gem</td><td class="td1">Weapon</td><td class="td1">4</td><td class="td1">Intimidating strike, empower it if u already have it</td><td class="td1">20 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=211">HERE</a></td></tr>
+						<tr><td class="td2">Mortalis Coin</td><td class="td2">Armor</td><td class="td2">4</td><td class="td2">Grants Diehard for 10 min</td><td class="td2">20 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2110">HERE</a></td></tr>
+						<tr><td class="td1">Eye of Enlightenment</td><td class="td1">Weapon</td><td class="td1">5</td><td class="td1">Recall knowledge on a weapon strike</td><td class="td1">25 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1021">HERE</a></td></tr>
+						<tr><td class="td2">Rhino Hide Brooch ☼</td><td class="td2">Armor</td><td class="td2">5</td><td class="td2">Resistance 5 to physicalin that creature's turn</td><td class="td2">28 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1090">HERE</a></td></tr>
+						<tr><td class="td1">Copper Penny</td><td class="td1">Clothing</td><td class="td1">5</td><td class="td1">Stand up and not be prone in that turn</td><td class="td1">30 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2100">HERE</a></td></tr>
+						<tr><td class="td2">Emerald Grasshopper</td><td class="td2">Armor</td><td class="td2">5</td><td class="td2">Better high jump</td><td class="td2">30 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=208">HERE</a></td></tr>
+						<tr><td class="td1">Malleable Clay ☼</td><td class="td1">Weapon</td><td class="td1">5</td><td class="td1">swap ur physical dmg for 1 min</td><td class="td1">30 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1522">HERE</a></td></tr>
+						<tr><td class="td2">Poracha Fulu ☼</td><td class="td2">Armor</td><td class="td2">5</td><td class="td2">Negates persistent dmg that turn</td><td class="td2">30 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2040">HERE</a></td></tr>
+						<tr><td class="td1">Ghostbane Fulu</td><td class="td1">Weapon</td><td class="td1">6</td><td class="td1">ghost touch for 1 minute</td><td class="td1">40 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=978">HERE</a></td></tr>
+						<tr><td class="td2">Peachwood Talisman ☼</td><td class="td2">Armor</td><td class="td2">6</td><td class="td2">Sense attack from undeads, not flat footed by them</td><td class="td2">40 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1542">HERE</a></td></tr>
+						<tr><td class="td1">Binding Coil</td><td class="td1">Weapon</td><td class="td1">6* , 13</td><td class="td1">Grapple as free action</td><td class="td1">50 , 450 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1018">HERE</a></td></tr>
+						<tr><td class="td2">Iron Cube</td><td class="td2">Weapon</td><td class="td2">6</td><td class="td2">Knockdown, and better knockdown if you already have it</td><td class="td2">50 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=218">HERE</a></td></tr>
+						<tr><td class="td1">Dragonfly Fulu</td><td class="td1">Armor</td><td class="td1">7</td><td class="td1">Jump</td><td class="td1">60 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2032">HERE</a></td></tr>
+						<tr><td class="td2">Grim Trophy</td><td class="td2">Armor</td><td class="td2">7</td><td class="td2">You can demoralize or coerce 2 targets instead of 1</td><td class="td2">55 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=216">HERE</a></td></tr>
+						<tr><td class="td1">Emergency Eye</td><td class="td1">Armor</td><td class="td1">7</td><td class="td1">Negates blinded for 1 round</td><td class="td1">60 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2104">HERE</a></td></tr>
+						<tr><td class="td2">Murderer's Knot</td><td class="td2">Weapon</td><td class="td2">7</td><td class="td2">Persistent damage/more if you have twist the knife</td><td class="td2">66 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=228">HERE</a></td></tr>
+						<tr><td class="td1">Ensnaring Disk</td><td class="td1">Shield</td><td class="td1">7</td><td class="td1">Attemp disarm on shield block</td><td class="td1">70 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2105">HERE</a></td></tr>
+						<tr><td class="td2">Swift Block Cabochon ☼</td><td class="td2">Shield</td><td class="td2">7</td><td class="td2">Shield block without having raise shield</td><td class="td2">70 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=235">HERE</a></td></tr>
+						<tr><td class="td1">Jade Bauble</td><td class="td1">Melee weapon</td><td class="td1">8</td><td class="td1">Enemies on your range becomes flat footed until next turn</td><td class="td1">100 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=222">HERE</a></td></tr>
+						<tr><td class="td2">Orchestral Brooch</td><td class="td2">Armor</td><td class="td2">8</td><td class="td2">+1 Performance check and success becomes crit success</td><td class="td2">100 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1025">HERE</a></td></tr>
+						<tr><td class="td1">Stormfeather</td><td class="td1">Armor</td><td class="td1">8</td><td class="td1">Grants fly for 1 min</td><td class="td1">100 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1034">HERE</a></td></tr>
+						<tr><td class="td2">Horned Lion Amulet ☼</td><td class="td2">Armor</td><td class="td2">9</td><td class="td2">Resistance 10 to fire 1 attack and 5 for 1 min</td><td class="td2">120 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2462">HERE</a></td></tr>
+						<tr><td class="td1">Vanishing Coin</td><td class="td1">Armor</td><td class="td1">10</td><td class="td1">Grants invisibility until the end of you next round</td><td class="td1">160 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=237">HERE</a></td></tr>
+						<tr><td class="td2">Iron Medallion</td><td class="td2">Armor</td><td class="td2">10</td><td class="td2">For 1 min +2 to fear saves and get a better rank</td><td class="td2">175 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=221">HERE</a></td></tr>
+						<tr><td class="td1">Lucky Rabbit's Foot ☼</td><td class="td1">Armor</td><td class="td1">10</td><td class="td1">Reroll a dex save and if you fail again stride</td><td class="td1">175 g`p</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=568">HERE</a></td></tr>
+						<tr><td class="td2">Mummified Bat</td><td class="td2">Weapon</td><td class="td2">10</td><td class="td2">Blind-fight for 1 min, echolocation if u had it</td><td class="td2">175 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=227">HERE</a></td></tr>
+						<tr><td class="td1">Star of Cynosure ☼</td><td class="td1">Armor</td><td class="td1">10</td><td class="td1">+2 to mental enchantment spells for 1 min</td><td class="td1">175 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2423">HERE</a></td></tr>
+						<tr><td class="td2">Ruby Capacitor</td><td class="td2">Staff</td><td class="td2">10 , 14 , 18</td><td class="td2">More charges to your staff for that turn</td><td class="td2">180 , 800 , 4500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2113">HERE</a></td></tr>
+						<tr><td class="td1">Fade Band</td><td class="td1">Armor</td><td class="td1">12</td><td class="td1">It cast invisibility on you when an attack misses you</td><td class="td1">320 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=210">HERE</a></td></tr>
+						<tr><td class="td2">Dragonscale Cameo</td><td class="td2">Armor</td><td class="td2">12</td><td class="td2">Fly speed of 50 in 5 minutes</td><td class="td2">400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2102">HERE</a></td></tr>
+						<tr><td class="td1">Shrieking Skull</td><td class="td1">Firearm/Crossbow</td><td class="td1">12</td><td class="td1">when u strike demoralize all enemies at 30ft of the target</td><td class="td1">400 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1233">HERE</a></td></tr>
+						<tr><td class="td2">Reflecting Shard ☼</td><td class="td2">Shield</td><td class="td2">13 , 17</td><td class="td2">Spell turning(reflect spell) with athletics</td><td class="td2">400 , 2500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2111">HERE</a></td></tr>
+						<tr><td class="td1">Mending Lattice ☼</td><td class="td1">Shield/Weapon</td><td class="td1">13</td><td class="td1">Negates the dmg an item would take and repair it</td><td class="td1">525 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=224">HERE</a></td></tr>
+						<tr><td class="td2">False Death Vial ☼</td><td class="td2">Clothing</td><td class="td2">13 , 16</td><td class="td2">Incapacitate -> 1 hp and cast drop dead</td><td class="td2">600 , 2000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2106">HERE</a></td></tr>
+						<tr><td class="td1">Viper's Fang</td><td class="td1">Weapon</td><td class="td1">14</td><td class="td1">Attack fo opportunity (free action if you already have it)</td><td class="td1">850 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=238">HERE</a></td></tr>
+						<tr><td class="td2">Vapor Sphere</td><td class="td2">Armor</td><td class="td2">14</td><td class="td2">Resistance 25 to a triggering trap or undetected enemy</td><td class="td2">900 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1036">HERE</a></td></tr>
+						<tr><td class="td1">Dragonclaw Scutcheon</td><td class="td1">Shield</td><td class="td1">16</td><td class="td1">Inmmune to a type of dmg that depends od the talisman</td><td class="td1">1600 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2101">HERE</a></td></tr>
+						<tr><td class="td2">Flame Navette</td><td class="td2">Armor</td><td class="td2">16</td><td class="td2">Grants fighter's Determination feat</td><td class="td2">1800 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=213">HERE</a></td></tr>
+						<tr><td class="td1">Ghost Dust</td><td class="td1">Armor</td><td class="td1">16</td><td class="td1">Greater Invisibility</td><td class="td1">1800 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=215">HERE</a></td></tr>
+						<tr><td class="td2">Tusk and Fang Chain ☼</td><td class="td2">Armor</td><td class="td2">16</td><td class="td2">WHen grap or being grabbed, DC 35 will Confused</td><td class="td2">1800 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=952">HERE</a></td></tr>
+						<tr><td class="td1">Dispelling Sliver</td><td class="td1">Weapon</td><td class="td1">17</td><td class="td1">8th level dispel magic on a strike, better if you have Dispelling Slice</td><td class="td1">2400 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=205">HERE</a></td></tr>
+
+          </table>
+
+				</div>
+
+				<div class="hojahorizontal">
+
+					<h1>Others</h1>
+          <br>
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+
+          </table>
+
+				</div>
+
+				<div class="hojahorizontal">
+					<header>Accesories</header>
+
+          <h1>Accesories that increases skills</h1>
+          <table class="tablacentral2">
+            <tr><th class="td3">Name</th><th class="td3">Skill Increase</th><th class="td3">Level</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><th class="td3" colspan="5">ACROBATICS</th>
+
+              <tr><td class="td1">Braceles of Dashing</td><td class="td1">+1</td><td class="td1">3</td><td class="td1">58 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=415">HERE</a></td></tr>
+              <tr><td class="td2">Boots of Elvenkind</td><td class="td2">+1 , +2</td><td class="td2">5 , 11</td><td class="td2">145 , 1250 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=413">HERE</a></td></tr>
+              <tr><td class="td1">Daredevil Boots</td><td class="td1">+2 , +3</td><td class="td1">10 , 17</td><td class="td1">900 , 14000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=429">HERE</a></td></tr>
+              <tr><td class="td2">Anklets of Alacrity</td><td class="td2">+3</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=397">HERE</a></td></tr>
+							<tr><td class="td1">Mercurial Mantle</td><td class="td1">+3</td><td class="td1">18</td><td class="td1">24000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1067">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">ARCANA</th>
+
+              <tr><td class="td1">Hat of the Magi</td><td class="td1">+1 , +2</td><td class="td1">3 , 9</td><td class="td1">50 , 650 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=443">HERE</a></td></tr>
+              <tr><td class="td2">Ring of Wizardry ☼</td><td class="td2">+1 , +2</td><td class="td2">7 , 10 , 12 , 14</td><td class="td2">360 , 1000 , 2000 , 4500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=462">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">ATHLETICS</th>
+
+              <tr><td class="td1">Lifting Belt</td><td class="td1">+1</td><td class="td1">4</td><td class="td1">80 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=447">HERE</a></td></tr>
+              <tr><td class="td2">Armbands of Athleticism</td><td class="td2">+2 , +3</td><td class="td2">9 , 17</td><td class="td2">645 , 13000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=409">HERE</a></td></tr>
+              <tr><td class="td1">Avalanche Boots</td><td class="td1">+3</td><td class="td1">17</td><td class="td1">15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2135">HERE</a></td></tr>
+              <tr><td class="td2">Belt of Giant Strength</td><td class="td2">+3</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=398">HERE</a></td></tr>
+							<tr><td class="td1">Titan's Grasp</td><td class="td1">+3</td><td class="td1">18</td><td class="td1">24000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1082">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">CRAFTING</th>
+
+              <tr><td class="td1">Crafter's Eyepiece</td><td class="td1">+1 , +2</td><td class="td1">3 , 11</td><td class="td1">60 , 1200 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=427">HERE</a></td></tr>
+              <tr><td class="td2">Artificer Spectacles</td><td class="td2">+3</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2134">HERE</a></td></tr>
+              <tr><td class="td1">Inexplicable Apparatus</td><td class="td1">+3</td><td class="td1">18</td><td class="td1">19000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=445">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">CRAFTING (ALCHEMY)</th>
+
+              <tr><td class="td1">Alchemist Goggles</td><td class="td1">+1 , +2 , +3</td><td class="td1">4 , 11 , 17</td><td class="td1">100 , 1400 , 15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=408">HERE</a></td></tr>
+              <tr><td class="td2">Alchemist's Haversack</td><td class="td2">+2</td><td class="td2">11</td><td class="td2">1400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2305">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">DECEPTION</th>
+
+              <tr><td class="td1">Ventriloquist's Ring</td><td class="td1">+1 , +2</td><td class="td1">3 , 9</td><td class="td1">60 , 670 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=468">HERE</a></td></tr>
+              <tr><td class="td2">Ring of Lies ☼</td><td class="td2">+2</td><td class="td2">10</td><td class="td2">850 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=456">HERE</a></td></tr>
+              <tr><td class="td1">Cape of the Mountebank ☼</td><td class="td1">+2</td><td class="td1">10</td><td class="td1">980 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=419">HERE</a></td></tr>
+              <tr><td class="td2">Circlet of Persuasion</td><td class="td2">+2</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=400">HERE</a></td></tr>
+
+          </table>
+				</div>
+
+        <div class="hojahorizontal">
+          <table class="tablacentral2">
+            <tr><th class="td3">Name</th><th class="td3">Skill Increase</th><th class="td3">Level</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><th class="td3" colspan="5">DIPLOMACY</th>
+
+              <tr><td class="td1">Diplomat's Badge</td><td class="td1">+1</td><td class="td1">5</td><td class="td1">125 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=431">HERE</a></td></tr>
+              <tr><td class="td2">Lover's Gloves</td><td class="td2">+1</td><td class="td2">8</td><td class="td2">500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=737">HERE</a></td></tr>
+              <tr><td class="td1">Messenger's Ring</td><td class="td1">+2 , +3</td><td class="td1">9 , 17</td><td class="td1">700 , 13500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=448">HERE</a></td></tr>
+							<tr><td class="td2">Breastplate of Command</td><td class="td2">+2 , +3</td><td class="td2">10 , 18</td><td class="td2">1000 , 22000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=148">HERE</a></td></tr>
+              <tr><td class="td1">Circlet of Persuasion</td><td class="td1">+2</td><td class="td1">17</td><td class="td1">15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=400">HERE</a></td></tr>
+							<tr><td class="td2">Troubadour's Cap</td><td class="td2">+2</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2144">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">INTIMIDATION</th>
+
+              <tr><td class="td1">Demon Mask</td><td class="td1">+1 , +2</td><td class="td1">4 , 10</td><td class="td1">85 , 900 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=430">HERE</a></td></tr>
+              <tr><td class="td2">Mask of the Banshee</td><td class="td2">+2 , +3</td><td class="td2">9 , 19</td><td class="td2">700 , 35000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=738">HERE</a></td></tr>
+              <tr><td class="td1">Gorget of the Primal Roar</td><td class="td1">+2</td><td class="td1">11</td><td class="td1">1250 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=439">HERE</a></td></tr>
+              <tr><td class="td2">Dread Blindfold</td><td class="td2">+3</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=433">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">MEDICINE</th>
+
+              <tr><td class="td1">Healer's Gloves</td><td class="td1">+1 , +2</td><td class="td1">4 , 9</td><td class="td1">80 , 700 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=444">HERE</a></td></tr>
+              <tr><td class="td2">Marvelous Medicines</td><td class="td2">+2 , +3</td><td class="td2">12 , 18</td><td class="td2">1800 , 19000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=261">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">NATURE</th>
+
+              <tr><td class="td1">Primeval Mistletoe</td><td class="td1">+1 , +2</td><td class="td1">6 , 14</td><td class="td1">230 , 3900 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=263">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">OCCULTISM</th>
+
+              <tr><td class="td1">Pendant of the Occult</td><td class="td1">+1 , +2</td><td class="td1">3 , 9</td><td class="td1">60 , 650 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=450">HERE</a></td></tr>
+              <tr><td class="td2">Archivist's Gaze</td><td class="td2">+3</td><td class="td2">18</td><td class="td2">24000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1038">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">PERFORMANCE</th>
+
+              <tr><td class="td1">Persona Mask</td><td class="td1">+1 , +2</td><td class="td1">3 , 9</td><td class="td1">50 , 650 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=451">HERE</a></td></tr>
+              <tr><td class="td2">Dancing Scarf</td><td class="td2">+1 , +2</td><td class="td2">3 , 9</td><td class="td2">60 , 650 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=428">HERE</a></td></tr>
+              <tr><td class="td1">Maestro's Instrument</td><td class="td1">+1 , +2 , +3</td><td class="td1">3 , 10 , 18</td><td class="td1">60 , 900 , 19000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=260">HERE</a></td></tr>
+							<tr><td class="td2">Troubadour's Cap</td><td class="td2">+2</td><td class="td2">17</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2144">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">RELIGION</th>
+
+							<tr><td class="td1">Thurible of Revelation</td><td class="td1">+1 , +2 , +3</td><td class="td1">3 , 10 , 18</td><td class="td1">55 , 900 , 19000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=267">HERE</a></td></tr>
+              <tr><td class="td2">Phylactery of Faithfulness</td><td class="td2">+2 , +3</td><td class="td2">9 , 17</td><td class="td2">680 , 13000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=452">HERE</a></td></tr>
+              <tr><td class="td1">Miter of Communion ☼</td><td class="td1">+2</td><td class="td1">10</td><td class="td1">800 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=570">HERE</a></td></tr>
+              <tr><td class="td2">Sage's Lash</td><td class="td2">+3</td><td class="td2">18</td><td class="td2">24000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1072">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">SOCIETY</th>
+
+              <tr><td class="td1">Choker of Elocution</td><td class="td1">+1 , +2</td><td class="td1">6 , 10</td><td class="td1">200 , 850 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=422">HERE</a></td></tr>
+
+          </table>
+        </div>
+
+        <div class="hojahorizontal">
+          <table class="tablacentral2">
+            <tr><th class="td3">Name</th><th class="td3">Skill Increase</th><th class="td3">Level</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><th class="td3" colspan="5">STEALTH</th>
+
+              <tr><td class="td1">Shadow (armor rune)</td><td class="td1">+1 , +2 , +3</td><td class="td1">5 , 9 , 17</td><td class="td1">55 , 650 , 14000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=288">HERE</a></td></tr>
+              <tr><td class="td2">Clandestine Cloak ☼</td><td class="td2">+1 , +2</td><td class="td2">6 , 10</td><td class="td2">230 , 900 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=423">HERE</a></td></tr>
+              <tr><td class="td1">Cloak of Elvenkind</td><td class="td1">+1 , +2</td><td class="td1">7 , 12</td><td class="td1">360 , 1750 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=424">HERE</a></td></tr>
+              <tr><td class="td2">Cloak of the Bat</td><td class="td2">+2 , +3</td><td class="td2">10 , 17</td><td class="td2">950 , 13000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=425">HERE</a></td></tr>
+							<tr><td class="td1">Mercurial Mantle</td><td class="td1">+3</td><td class="td1">18</td><td class="td1">24000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1067">HERE</a></td></tr>
+              <tr><td class="td2">Shadowmist Cape</td><td class="td2">+3</td><td class="td2">19</td><td class="td2">40000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2143">HERE</a></td></tr>
+              <tr><td class="td1">Silhouette Cloak ☼</td><td class="td1">+3</td><td class="td1">20</td><td class="td1">70000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1306">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">SURVIVAL</th>
+
+              <tr><td class="td1">Coyote Cloak</td><td class="td1">+1 , +2</td><td class="td1">3 , 9</td><td class="td1">60 , 650 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=426">HERE</a></td></tr>
+							<tr><td class="td2">Voyager's Pack ☼</td><td class="td2">+3</td><td class="td2">17</td><td class="td2">14800 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=469">HERE</a></td></tr>
+
+
+            <tr><th class="td3" colspan="5">THIEVERY</th>
+
+              <tr><td class="td1">Skeleton Key</td><td class="td1">+1 , +2</td><td class="td1">5 , 11</td><td class="td1">125 , 1250 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=266">HERE</a></td></tr>
+              <tr><td class="td2">Insistent Door Knocker</td><td class="td2">+1 , +2 , +3</td><td class="td2">6 , 11 , 17</td><td class="td2">225 , 1250 , 13500 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=511">HERE</a></td></tr>
+              <tr><td class="td1">Pilferer's Gloves</td><td class="td1">+2 (or thievery rank up)</td><td class="td1">17</td><td class="td1">15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2141">HERE</a></td></tr>
+
+            <tr><th class="td3" colspan="5">SPECIALS</th>
+
+						<tr><td class="td2">Mask of Allure</td><td class="td2">+2 (cha skills)</td><td class="td2">18</td><td class="td2">24000</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1066">HERE</a></td></tr>
+						<tr><td class="td1">Brooch of Inspiration ☼</td><td class="td1">+1 , +2 , +3 (lore skills)</td><td class="td1">8 , 11 , 17</td><td class="td1">425 , 1200 , 12500 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1434">HERE</a></td></tr>
+						<tr><td class="td2">Possibility Tome</td><td class="td2">+3 (1 skill or lore)</td><td class="td2">18</td><td class="td2">22000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=262">HERE</a></td></tr>
+						<tr><td class="td1">Ring of Maniacal Devices</td><td class="td1">+2 (traps and lockpick)</td><td class="td1">11 , 18</td><td class="td1">1175 , 21000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=457">HERE</a></td></tr>
+
+          </table>
+
+          <h1>Worn Items</h1>
+          <br>
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+            <tr><td class="td1">Wayfinder ☼</td><td class="td1">2</td><td class="td1">Can contain an aeon stone and get his benefits</td><td class="td1">28 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=470">HERE</a></td></tr>
+            <tr><td class="td2">Backfire Mantle</td><td class="td2">3 , 8</td><td class="td2">+Reflex saves to your spells(allies too) and splash resistance</td><td class="td2">45 , 430 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1040">HERE</a></td></tr>
+            <tr><td class="td1">Blazons of Shared Power</td><td class="td1">3 , 11*</td><td class="td1">Share runes to another weapon (property runes at lvl 11)</td><td class="td1">52 , 1350 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1221">HERE</a></td></tr>
+            <tr><td class="td2">Golden Legion Epaulet ☼</td><td class="td2">3</td><td class="td2"><img src="1action.png"class="action1"> allies 60ft +1 attack, dmg, saves vs frightened</td><td class="td2">55 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=499">HERE</a></td></tr>
+            <tr><td class="td1">Tracker's Goggles</td><td class="td1">3 , 9</td><td class="td1">Boost to sense direction and track</td><td class="td1">60 , 660 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=467">HERE</a></td></tr>
+						<tr><td class="td2">Ring of Observation ☼</td><td class="td2">3 , 7* , 10</td><td class="td2"><img src="1action.png"class="action1"> Concentrate to detect enemies at 30 ft, higher grades grants invisibility</td><td class="td2">125 , 300 , 1160 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2465">HERE</a></td></tr>
+            <tr><td class="td1">Handwraps of Mighty Blows</td><td class="td1">2 , 4 , 10 ...</td><td class="td1">Weapons for characters that uses unarmed attacks</td><td class="td1">35 , 100 , 1000 gp ...</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=441">HERE</a></td></tr>
+            <tr><td class="td2">Necklace of Fireballs</td><td class="td2">5 , 7 , 9 ...</td><td class="td2">Fireballs everywhere</td><td class="td2">44 , 115 , 300 gp ...</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=449">HERE</a></td></tr>
+						<tr><td class="td1">Spectacles of Understanding ☼</td><td class="td1">5 , 11</td><td class="td1">Plus to decipher writting and <img src="1action.png"class="action1"> <u>comprehend language</u> (written)</td><td class="td1">130 , 1200 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=882">HERE</a></td></tr>
+            <tr><td class="td2">Bravery Baldric</td><td class="td2">5 , 7 , 9 ...</td><td class="td2">Gives spells with <img src="2action.png"class="action1"> (fleet step, fly,haste..)</td><td class="td2">150 , 350 , 700 gp ...</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2309">HERE</a></td></tr>
+            <tr><td class="td1">Goggles of Night</td><td class="td1">5 , 11 , 18</td><td class="td1">Plus to perception and <img src="1action.png"class="action1"> darkvision</td><td class="td1">150 , 1250 , 20000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=438">HERE</a></td></tr>
+						<tr><td class="td2">Grim Rim ☼</td><td class="td2">5</td><td class="td2">Detect undead on exploration and <img src="reaction.png"class="action1"> reduce drain</td><td class="td2">150 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1538">HERE</a></td></tr>
+            <tr><td class="td1">Tactician's Helm</td><td class="td1">5</td><td class="td1">+1 Warfare lore and charge it with <u>Attack of Opportunity</u> to <img src="1action.png"class="action1"> effects</td><td class="td1">160 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2339">HERE</a></td></tr>
+						<tr><td class="td2">Ring of the Ram</td><td class="td2">6 , 13</td><td class="td2">1 per min u use actions to do a blast of force dmg DC fortitude</td><td class="td2">220 , 2700 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=461">HERE</a></td></tr>
+						<tr><td class="td1">Cassisian Helmet</td><td class="td1">6</td><td class="td1">+1 status to AC and saves vs fiend and undead creatures</td><td class="td1">225 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2333">HERE</a></td></tr>
+						<tr><td class="td2">Vaultbreaker's Harness</td><td class="td2">6</td><td class="td2">It has tools for infiltration and <img src="1action.png"class="action1"> +10 speed and +1 stealth</td><td class="td2">230 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2307">HERE</a></td></tr>
+
+          </table>
+        </div>
+
+				<div class="hojahorizontal">
+
+					<br>
+					<br>
+
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+						<tr><td class="td2">Ring of Energy Resistance</td><td class="td2">6 , 10 , 14</td><td class="td2">Grants resistance to 1 type of energy dmg</td><td class="td2">245 , 975 , 4400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=455">HERE</a></td></tr>
+            <tr><td class="td1">Crown of the Companion ☼</td><td class="td1">6</td><td class="td1">+1 Diplomacy and <img src="2action.png"class="action1"> to cast <u>shield other</u> and healing when finished</td><td class="td1">250 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2334">HERE</a></td></tr>
+            <tr><td class="td2">Energy Robe ☼</td><td class="td2">7 , 8 , 9 , 10</td><td class="td2">Grants energy resistance and <img src="2action.png"class="action1"> +30 status speed bonus (fire)</td><td class="td2">320 , 450 , 575 , 900 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1317">HERE</a></td></tr>
+            <tr><td class="td1">Fearless Sash</td><td class="td1">7</td><td class="td1">+1 Saves to frightened and <img src="1action.png"class="action1"> 5-ft emanation reduce frightened</td><td class="td1">325 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2311">HERE</a></td></tr>
+            <tr><td class="td2">Ring of Sustenance ☼</td><td class="td2">7</td><td class="td2">You just need 2 hours to full rest and you don't need to eat or drink</td><td class="td2">325 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=459">HERE</a></td></tr>
+						<tr><td class="td1">Slippers of Spider Climbing</td><td class="td1">7</td><td class="td1"><img src="1action.png"class="action1">Grants 20-ft climb speed and u dont need hands to do that</td><td class="td1">325 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=465">HERE</a></td></tr>
+            <tr><td class="td2">Boots of Bounding</td><td class="td2">7 , 14</td><td class="td2">Gives item bonus speed and plus to high/long jump</td><td class="td2">340 , 4250 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=412">HERE</a></td></tr>
+            <tr><td class="td1">Gloves of Storing ☼</td><td class="td1">7</td><td class="td1">Store an item of 1 bulk or less and release it with <img src="free_action.png"class="action1"></td><td class="td1">340 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=437">HERE</a></td></tr>
+            <tr><td class="td2">Swarmeater's Clasp</td><td class="td2">8</td><td class="td2">resistance 10 to physical dmg from swarm/<img src="2action.png"class="action1"> healing and dmg to swarm</td><td class="td2">460 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2347">HERE</a></td></tr>
+						<tr><td class="td1">Winged Boots</td><td class="td1">10</td><td class="td1"><img src="2action.png"class="action1"> 30-ft fly speed for 10 min</td><td class="td1">850 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=472">HERE</a></td></tr>
+            <tr><td class="td2">Jaathoom's Scarf</td><td class="td2">10</td><td class="td2">REWORK IN PROGRESS</td><td class="td2">900 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2582">HERE</a></td></tr>
+            <tr><td class="td1">Ring of Counterspells ☼</td><td class="td1">10</td><td class="td1">Store a spell on the ring and u can use <img src="reaction.png"class="action1"> to counteract</td><td class="td1">925 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=454">HERE</a></td></tr>
+						<tr><td class="td2">Shadow Signet</td><td class="td2">10</td><td class="td2">Instead of using enemy's AC you use an enemy save</td><td class="td2">1000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1073">HERE</a></td></tr>
+						<tr><td class="td1">Envisioning Mask</td><td class="td1">11</td><td class="td1"><img src="1action.png"class="action1">Can't talk but have telepathy 100 ft, understandable to all creatures</td><td class="td1">1200 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=729">HERE</a></td></tr>
+						<tr><td class="td2">Robe of Stone ☼</td><td class="td2">11</td><td class="td2">You can eat rocks/gems/metal to subsist and <img src="2action.png"class="action1"> elemental form</td><td class="td2">1400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2593">HERE</a></td></tr>
+						<tr><td class="td1">Sharkskin Robe</td><td class="td1">12</td><td class="td1">Swim speed = land speed, +2 athletics. <img src="2action.png"class="action1"> 1 min attacks -> underwater rune</td><td class="td1">1900 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2631">HERE</a></td></tr>
+						<tr><td class="td2">Boots of Speed</td><td class="td2">13</td><td class="td2">+5 speed and <img src="1action.png"class="action1"> quickened for 1 min</td><td class="td2">3000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=414">HERE</a></td></tr>
+						<tr><td class="td1">Amulet of the Third Eye</td><td class="td1">17</td><td class="td1">+2 perception, wisdom increase and <img src="2action.png"class="action1"> cast <u>true seeing</u></td><td class="td1">15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2132">HERE</a></td></tr>
+						<tr><td class="td2">Armbands of the Gorgon</td><td class="td2">17</td><td class="td2"><u>incapacitation</u> effects -> one degree of success better, CON increase and <img src="1action.png"class="action1"> remove condition</td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2133">HERE</a></td></tr>
+						<tr><td class="td1">Belt of Regeneration</td><td class="td1">17</td><td class="td1">15 temp hp, CON increase and <img src="1action.png"class="action1"> 2d4 rounds Regeneration (15 hp)</td><td class="td1">15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=399">HERE</a></td></tr>
+						<tr><td class="td2">Diadem of Intellect</td><td class="td2">17</td><td class="td2">+3 Skill recall knowledge, INT increase and <img src="1action.png"class="action1"> <u>hypercognition</u></td><td class="td2">15000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=401">HERE</a></td></tr>
+						<tr><td class="td1">Headband of Inspired Wisdom</td><td class="td1">17</td><td class="td1">WIS increase, <img src="1action.png"class="action1"> <u>augury</u> and <img src="reaction.png"class="action1"> reroll confused, fascinated, stupefied savingh throw</td><td class="td1">15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=402">HERE</a></td></tr>
+						<tr><td class="td2">Emberheart</td><td class="td2">18</td><td class="td2">15 Poison resistance and <img src="2action.png"class="action1"> 30-foot emanation regain 30 HP and +3 fort saves until next turn </td><td class="td2">24000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1054">HERE</a></td></tr>
+						<tr><td class="td1">Third Eye</td><td class="td1">19</td><td class="td1">+3 Perception checks, 9th-level read auras passively on 30 ft and <img src="2action.png"class="action1"> 8-th-level <u>true seeing</u></td><td class="td1">40000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=466">HERE</a></td></tr>
+						<tr><td class="td2">Laurel of the Empath</td><td class="td2">20</td><td class="td2">Initiative(perception) advantage, WIS increase, <img src="reaction.png"class="action1"> receive half dmg, <img src="reaction.png"class="action1"> fail saving throw -> success</td><td class="td2">70000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2139">HERE</a></td></tr>
+						<tr><td class="td1">Beguiling Crown ☼</td><td class="td1">20</td><td class="td1">Improve attitude nearly creatures, <img src="1action.png"class="action1"> <u>sanctuary</u> <img src="reaction.png"class="action1">DC 41 Will or fail attack and be friendly</td><td class="td1">80000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2136">HERE</a></td></tr>
+						<tr><td class="td2">Dragon Handwraps</td><td class="td2">20</td><td class="td2">+4 athletics to grapple and shove, STR increase, <img src="2action.png"class="action1"> 7th-level <u>burning hands</u>, <img src="free_action.png"class="action1">+2 DC to escape</td><td class="td2">80000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2138">HERE</a></td></tr>
+
+          </table>
+        </div>
+
+				<div class="hojahorizontal">
+
+					<h1>Class specific items</h1>
+					<br>
+
+					<table class="tablacentral2">
+
+						<tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+						<tr><td class="td1">Gate Attenuator</td><td class="td1">3 , 11 , 17</td><td class="td1">Basic item for <u>kineticist</u> that increases attack rolls</td><td class="td1">60 , 1400 , 15000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2654">HERE</a></td></tr>
+						<tr><td class="td2">Instinct Crown</td><td class="td2">10</td><td class="td2">Item for <u>barbarians</u> that empowers their <u>rage</u></td><td class="td2">900 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2338">HERE</a></td></tr>
+						<tr><td class="td1">Druid's Vestments</td><td class="td1">10</td><td class="td1"><u>Druid</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1000gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=434">HERE</a></td></tr>
+						<tr><td class="td2">Specialist's Ring</td><td class="td2">10</td><td class="td2"><u>Wizard</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td2">1000gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1077">HERE</a></td></tr>
+						<tr><td class="td1">Cassock of Devotion</td><td class="td1">11</td><td class="td1"><u>Cleric</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1150gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=420">HERE</a></td></tr>
+						<tr><td class="td2">Hexing Jar</td><td class="td2">11</td><td class="td2"><u>Witch</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td2">1200 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2324">HERE</a></td></tr>
+						<tr><td class="td1">Mask of Uncanny Breath</td><td class="td1">11</td><td class="td1"><u>Occult Monk</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1200 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2326">HERE</a></td></tr>
+						<tr><td class="td2">Mind's Light Circlet</td><td class="td2">11</td><td class="td2"><u>Psychic</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td2">1200 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2328">HERE</a></td></tr>
+						<tr><td class="td1">Oracular Crown</td><td class="td1">11</td><td class="td1"><u>Oracle</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1200 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2329">HERE</a></td></tr>
+						<tr><td class="td2">Master Magus Ring</td><td class="td2">11</td><td class="td2"><u>Magus</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td2">1250 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2327">HERE</a></td></tr>
+						<tr><td class="td1">Warden's Signet</td><td class="td1">11</td><td class="td1"><u>Ranger</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1250 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2330">HERE</a></td></tr>
+						<tr><td class="td2">Accompaniment Cloak</td><td class="td2">11</td><td class="td2"><u>Bard</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td2">1300 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2318">HERE</a></td></tr>
+						<tr><td class="td1">Ki-Channeling Beads</td><td class="td1">11</td><td class="td1"><u>Divine Monk</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1300 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2325">HERE</a></td></tr>
+						<tr><td class="td2">Alchemist's Haversack</td><td class="td2">11</td><td class="td2">A bag of holding that <u>Alchemist</u> uses <img src="1action.png"class="action1"> to get and additional batch</td><td class="td2">1400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2305">HERE</a></td></tr>
+						<tr><td class="td1">Dragon Rune Bracelet</td><td class="td1">11</td><td class="td1"><u>Draconic Sorcerer</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">1400 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2322">HERE</a></td></tr>
+						<tr><td class="td2">Eidolon Cape</td><td class="td2">11</td><td class="td2"><u>Summoner</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td2">1400 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2323">HERE</a></td></tr>
+						<tr><td class="td1">Spectacles of Inquiry</td><td class="td1">12</td><td class="td1"><u>Investigator</u> REWORK IN PROGRESS</td><td class="td1">1750 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2316">HERE</a></td></tr>
+						<tr><td class="td2">Berserker's Cloak</td><td class="td2">12 , 19</td><td class="td2"><u>Animal instinct barbarian</u> better attacks</td><td class="td2">2,000 , 40000 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=411">HERE</a></td></tr>
+						<tr><td class="td1">Bloodline Robe</td><td class="td1">12</td><td class="td1"><u>Sorcerer</u> <img src="free_action.png"class="action1"> regains 1 focus point</td><td class="td1">2,000 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2319">HERE</a></td></tr>
+
+					</table>
+				</div>
+
+				<div class="hojahorizontal">
+
+					<h1>Held Items</h1>
+          <br>
+
+          <table class="tablacentral2">
+
+            <tr><th class="td3">Name</th><th class="td3">Level</th><th class="td3">Summary</th><th class="td3">Price</th><th class="td3">Link</th></tr>
+						<tr><td class="td1">Cantrip Deck</td><td class="td1">1 , 1</td><td class="td1">a deck that contains cantrips</td><td class="td1">5 , 20 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1046">HERE</a></td></tr>
+            <tr><td class="td2">Coin of Comfort ☼</td><td class="td2">3</td><td class="td2"><img src="1action.png"class="action1">Reduce frigtened in 1</td><td class="td2">45 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=1271">HERE</a></td></tr>
+            <tr><td class="td1">Bag of holding</td><td class="td1">4 , 7 , 11 , 13</td><td class="td1">Hold your items properly</td><td class="td1">75 , 300 , 1200 , 2400 gp</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=249">HERE</a></td></tr>
+            <tr><td class="td2">Jug of Fond Remembrance</td><td class="td2">4</td><td class="td2">+1 or +2 diplomacy and <img src="1action.png"class="action1"> Recall knowledge(u can't fail just crit fail)</td><td class="td2">75 gp</td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=2193">HERE</a></td></tr>
+            <tr><td class="td1">Holy Prayer Beads ☼</td><td class="td1">5 , 11</td><td class="td1">When u cast a divine spell u cast bless or heal for free</td><td class="td1">160 , 1400</td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=256">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+            <tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"></td><td class="td1"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+						<tr><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"></td><td class="td2"><a href="https://2e.aonprd.com/Equipment.aspx?ID=">HERE</a></td></tr>
+
+          </table>
+        </div>
+
+    </body>
+</html>
